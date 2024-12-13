@@ -44,6 +44,9 @@ error_reporting(0);
           </ul>
         </li>
         <li class="nav-item">
+          <a class="nav-link" href="event/from.php">Create events</a>
+        </li>
+        <li class="nav-item">
           <a class="nav-link" href="change-password.php">Change-Password</a>
         </li>
         <li class="nav-item">

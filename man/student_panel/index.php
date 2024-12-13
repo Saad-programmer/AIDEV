@@ -131,8 +131,8 @@
 <body>
     <header>
         <div class="logo" title="University Management System">
-            <img src="../images/this.jpg" alt="Logo" class="large-image">
-            <h2>AI<span class="danger">&</span>DEV</h2>
+        <img src="../../img/icon000.png" alt="Logo" style="height: 40px; width: 150px; max-width: none; right: 100px; top: -100px;">
+            <h2><span class="danger"></span></h2>
         </div>
         <div class="navbar">
         <a href="index.php">

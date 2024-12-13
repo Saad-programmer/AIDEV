@@ -19,6 +19,8 @@
         rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" />
+
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
@@ -30,7 +32,7 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style2.css" rel="stylesheet">
 
 
 
@@ -49,9 +51,9 @@
 
     <!-- Navbar Start -->
     <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
-        <a href="index.php" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
-            <p class="m-0 fw-bold" style="font-size: 25px;"><img src="img/icon.png" alt="" height="50px">AI&<span
-                    style="color: rgba(0, 0, 255, 0.5);">DEV Community</span></p>
+    <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <img src="img/icon.png" alt="" height="200px"><span
+                    style="color: #5a08dd;"></span>
         </a>
         <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
             style="border: none;">
@@ -61,6 +63,7 @@
             <div class="navbar-nav ms-auto p-4 p-lg-0">
                 <a href="index.php" class="nav-item nav-link active">Home</a>
                 <a href="about.php" class="nav-item nav-link">About</a>
+                <a href="/PLAT/man/admin_panel/event/event1.php" class="nav-item nav-link">Events</a>
                 <a href="courses.php" class="nav-item nav-link">Courses</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
@@ -114,9 +117,9 @@
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
-                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="https://www.linkedin.com/in/ajay-panwar-8077b925a/"><i class="fab fa-linkedin"></i></a>
-                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="mailto:ajaypanwar7472@gmail.com"><i class="fa fa-envelope"></i></a>
-                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="https://github.com/ajaypanwar7472"><i class="fab fa-github"></i></a>
+                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="https://www.linkedin.com/in/sanaa-el-filali-87816b8a/"><i class="fab fa-linkedin"></i></a>
+                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="mailto:sanaa.elfilali@univh2c.ma"><i class="fa fa-envelope"></i></a>
+                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="https://github.com/elfilalis"><i class="fab fa-github"></i></a>
                             </div>
                         </div>
                         <div class="text-center p-4">
@@ -129,7 +132,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/0.jpeg" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/pro.jpg" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -140,7 +143,7 @@
                         </div>
                         <div class="text-center p-4">
                             <h5 class="mb-0">Ikrame Ezzirague</h5>
-                            <small>Team Member</small>
+                            <small>President</small>
                         </div>
                     </div>
                 </div>
@@ -148,7 +151,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/cap1.png" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/vice.png" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -158,8 +161,8 @@
                             </div>
                         </div>
                         <div class="text-center p-4">
-                            <h5 class="mb-0">Salma Mourad</h5>
-                            <small>Team Member</small>
+                            <h5 class="mb-0">Hiba JANNANE</h5>
+                            <small>vice-president</small>
                         </div>
                     </div>
                 </div>
@@ -167,7 +170,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/team-4.png" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/resp4.png" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -177,8 +180,8 @@
                             </div>
                         </div>
                         <div class="text-center p-4">
-                            <h5 class="mb-0">Member Four</h5>
-                            <small>Team Member</small>
+                            <h5 class="mb-0">Hiba ADLIL</h5>
+                            <small>event manager</small>
                         </div>
                     </div>
                 </div>
@@ -186,7 +189,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/team-5.png" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/resp3.png" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -196,8 +199,8 @@
                             </div>
                         </div>
                         <div class="text-center p-4">
-                            <h5 class="mb-0">Member Five</h5>
-                            <small>Team Member</small>
+                            <h5 class="mb-0">Fatima-zahra ALAOUI</h5>
+                            <small>responsible for internal and external relations</small>
                         </div>
                     </div>
                 </div>
@@ -205,7 +208,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/team-6.png" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/sec.png" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -215,8 +218,8 @@
                             </div>
                         </div>
                         <div class="text-center p-4">
-                            <h5 class="mb-0">Member Six</h5>
-                            <small>Team Member</small>
+                            <h5 class="mb-0">Meriem SELMANE</h5>
+                            <small>Secretary General</small>
                         </div>
                     </div>
                 </div>
@@ -224,7 +227,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/team-7.png" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/tr.png" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -234,8 +237,8 @@
                             </div>
                         </div>
                         <div class="text-center p-4">
-                            <h5 class="mb-0">Member Seven</h5>
-                            <small>Team Member</small>
+                            <h5 class="mb-0">Fatima Zahrae Er-raqi</h5>
+                            <small>treasurer</small>
                         </div>
                     </div>
                 </div>
@@ -243,7 +246,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.8s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/team-8.png" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/resp2.png" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -253,8 +256,8 @@
                             </div>
                         </div>
                         <div class="text-center p-4">
-                            <h5 class="mb-0">Member Eight</h5>
-                            <small>Team Member</small>
+                            <h5 class="mb-0">Yassine IDRISSI MOUNTASSIR</h5>
+                            <small>digital and human actions manager</small>
                         </div>
                     </div>
                 </div>
@@ -262,7 +265,7 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.9s">
                     <div class="team-item bg-light">
                         <div class="overflow-hidden text-center pt-5">
-                            <img class="img-fluid" src="img/team-9.png" alt="" style="height: 200px; width: 200px;">
+                            <img class="img-fluid" src="upload/resp.png" alt="" style="height: 200px; width: 200px;">
                         </div>
                         <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
                             <div class="bg-light d-flex justify-content-center pt-2 px-1">
@@ -272,8 +275,26 @@
                             </div>
                         </div>
                         <div class="text-center p-4">
-                            <h5 class="mb-0">Member Nine</h5>
-                            <small>Team Member</small>
+                            <h5 class="mb-0">Kaoutar MOTASSIM</h5>
+                            <small>human resources manager</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item bg-light">
+                        <div class="overflow-hidden text-center pt-5">
+                            <img class="img-fluid" src="upload/design.png" alt="" style="height: 200px; width: 200px;">
+                        </div>
+                        <div class="position-relative d-flex justify-content-center" style="margin-top: -23px;">
+                            <div class="bg-light d-flex justify-content-center pt-2 px-1">
+                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="https://www.linkedin.com/in/member-3/"><i class="fab fa-linkedin"></i></a>
+                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="mailto:member3@example.com"><i class="fa fa-envelope"></i></a>
+                                <a target="_blank" class="btn btn-sm-square btn-primary mx-1" href="https://github.com/member3"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4">
+                            <h5 class="mb-0">Mohamed ELMASMARI</h5>
+                            <small>Chief Design</small>
                         </div>
                     </div>
                 </div>
@@ -281,6 +302,49 @@
         </div>
     </div>
     
+    <button class="button" id="openDocBtn">CLUB DOC</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
+
+<script>
+    document.getElementById('openDocBtn').addEventListener('click', function() {
+        // Open a small window
+        var windowContent = window.open('', 'pdfWindow', 'width=600,height=400');
+
+        // Add a container for the PDF to be rendered inside the new window
+        windowContent.document.write('<html><head><title>CLUB DOC</title></head><body><canvas id="pdfCanvas"></canvas></body></html>');
+        windowContent.document.close(); // Close the document to render the canvas
+
+        // URL of your PDF (you can replace this with your own URL)
+        var pdfUrl = 'upload/AIDEV.pdf'; // Replace with your actual PDF URL
+
+        // Function to render the PDF into the new window
+        var pdfjsLib = window.pdfjsLib;
+
+        pdfjsLib.getDocument(pdfUrl).promise.then(function(pdf) {
+            // Get the first page
+            pdf.getPage(1).then(function(page) {
+                var scale = 1.5;
+                var viewport = page.getViewport({ scale: scale });
+
+                // Set up the canvas to render the PDF
+                var canvas = windowContent.document.getElementById('pdfCanvas');
+                var context = canvas.getContext('2d');
+                canvas.height = viewport.height;
+                canvas.width = viewport.width;
+
+                // Render the page into the canvas
+                page.render({
+                    canvasContext: context,
+                    viewport: viewport,
+                    textLayer: true // Ensures the text is rendered and selectable
+                });
+            });
+        }).catch(function(error) {
+            console.error('Error loading PDF: ' + error);
+        });
+    });
+</script>
 
     <!-- Footer Start -->
     <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
@@ -296,37 +360,45 @@
                 </div>
                 <div class="col-lg-4 col-md-6">
                     <h4 class="text-white mb-3">Contact</h4>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Faculty Of Science BenMSICK, FSBM</p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+xxxx</p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>xxxxxx@gmail.com</p>
+                    <p class="mb-2">
+                        <i class="fa fa-map-marker-alt me-3"></i>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Faculty+of+Science+Ben+M'Sick,+FSBM" target="_blank">
+                            Faculty Of Science BenMSICK, FSBM</a>
+                    </p>
+                    <p class="mb-2">
+                        <i class="fa fa-envelope me-3"></i>
+                        <a href="mailto:aidevcommunity735@gmail.com">aidevcommunity735@gmail.com</a>
+                        </p>
                     <div class="d-flex pt-2">
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/aidev_communityfsbm"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/profile.php?id=61552792641869&mibextid=qi2Omg&rdid=gLS6MVUjcetn1w3k&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2FG6KF7b56dSLF2SYh%2F%3Fmibextid%3Dqi2Omg"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://api.whatsapp.com/send?phone=362"><i class="fab fa-whatsapp"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.tiktok.com/@ai.dev.community"><i class="fab fa-tiktok "></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/company/ai-dev-community/"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
 
-                <div class="col-lg-4 col-md-6">
+                <div class="col-lg-3 col-md-6">
+                <div class="subscribe-container">
                     <h4 class="text-white mb-3">Subscribe to our Newsletter</h4>
-                    <p>Subscribe now and join our growing community of learners committed to lifelong education! </p>
-                    <div class="position-relative mx-auto" style="max-width: 400px;">
-                        <form action="#">
-                            <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="email"
-                                placeholder="Your email" required>
-                            <button type="submit"
-                                class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"><a
-                                    href="mailto:keertidvcorai@gmail.com">Subscribe</a></button>
+                    <p>Subscribe now and join our growing community of learners committed to lifelong education!</p>
+                    <div class="position-relative mx-auto subscribe-wrapper">
+                        <form action="subscribe.php" method="POST" id="newsletter-form" class="newsletter-form">
+                            <input class="form-control border-0 w-100 py-3 ps-4 pe-5 email-input" type="email"
+                                   placeholder="Your email" name="email" required>
+                            <button type="submit" class="btn btn-primary subscribe-button">Subscribe</button>
                         </form>
                     </div>
                 </div>
+            </div>
+
             </div>
         </div>
         <div class="container">
             <div class="copyright">
                 <div class="row">
                     <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom" href="index.php">AI&DEV</a>, All Right Reserved.
+                        &copy; <a class="border-bottom" href="index.php">AI&DEV Community</a>, All Right Reserved.
 
                     </div>
                 </div>
@@ -334,6 +406,7 @@
         </div>
     </div>
     <!-- Footer End -->
+
 
 
     <!-- Back to Top -->
@@ -350,6 +423,20 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+    <style>
+        .button {
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
 </body>
 
 </html>

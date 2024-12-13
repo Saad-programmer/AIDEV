@@ -19,6 +19,8 @@
         rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" />
+
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
@@ -30,7 +32,7 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style2.css" rel="stylesheet">
 
 </head>
 
@@ -47,9 +49,9 @@
 
     <!-- Navbar Start -->
     <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
-        <a href="index.php" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
-            <p class="m-0 fw-bold" style="font-size: 25px;"><img src="img/icon.png" alt="" height="50px">AI&<span
-                    style="color: rgba(0, 0, 255, 0.5);">DEV Community</span></p>
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <img src="img/icon.png" alt="" height="200px"><span
+                    style="color: #5a08dd;"></span>
         </a>
         <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
             style="border: none;">
@@ -59,6 +61,7 @@
             <div class="navbar-nav ms-auto p-4 p-lg-0">
                 <a href="index.php" class="nav-item nav-link active">Home</a>
                 <a href="about.php" class="nav-item nav-link">About</a>
+                <a href="/PLAT/man/admin_panel/event/event1.php" class="nav-item nav-link">Events</a>
                 <a href="courses.php" class="nav-item nav-link">Courses</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
@@ -593,37 +596,45 @@
                 </div>
                 <div class="col-lg-4 col-md-6">
                     <h4 class="text-white mb-3">Contact</h4>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Faculty Of Science BenMSICK/p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+xxxxxxx</p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>xxxxxxx@gmail.com</p>
+                    <p class="mb-2">
+                        <i class="fa fa-map-marker-alt me-3"></i>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Faculty+of+Science+Ben+M'Sick,+FSBM" target="_blank">
+                            Faculty Of Science BenMSICK, FSBM</a>
+                    </p>
+                    <p class="mb-2">
+                        <i class="fa fa-envelope me-3"></i>
+                        <a href="mailto:aidevcommunity735@gmail.com">aidevcommunity735@gmail.com</a>
+                        </p>
                     <div class="d-flex pt-2">
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/aidev_communityfsbm"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/profile.php?id=61552792641869&mibextid=qi2Omg&rdid=gLS6MVUjcetn1w3k&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2FG6KF7b56dSLF2SYh%2F%3Fmibextid%3Dqi2Omg"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://api.whatsapp.com/send?phone=362"><i class="fab fa-whatsapp"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.tiktok.com/@ai.dev.community"><i class="fab fa-tiktok "></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/company/ai-dev-community/"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
 
-                <div class="col-lg-4 col-md-6">
+                <div class="col-lg-3 col-md-6">
+                <div class="subscribe-container">
                     <h4 class="text-white mb-3">Subscribe to our Newsletter</h4>
-                    <p>Subscribe now and join our growing community of learners committed to lifelong education! </p>
-                    <div class="position-relative mx-auto" style="max-width: 400px;">
-                        <form action="#">
-                            <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="email"
-                                placeholder="Your email" required>
-                            <button type="submit"
-                                class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"><a
-                                    href="mailto:keertidvcorai@gmail.com">Subscribe</a></button>
+                    <p>Subscribe now and join our growing community of learners committed to lifelong education!</p>
+                    <div class="position-relative mx-auto subscribe-wrapper">
+                        <form action="subscribe.php" method="POST" id="newsletter-form" class="newsletter-form">
+                            <input class="form-control border-0 w-100 py-3 ps-4 pe-5 email-input" type="email"
+                                   placeholder="Your email" name="email" required>
+                            <button type="submit" class="btn btn-primary subscribe-button">Subscribe</button>
                         </form>
                     </div>
                 </div>
+            </div>
+
             </div>
         </div>
         <div class="container">
             <div class="copyright">
                 <div class="row">
                     <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom" href="index.php">AI&DEV</a>, All Right Reserved.
+                        &copy; <a class="border-bottom" href="index.php">AI&DEV Community</a>, All Right Reserved.
 
                     </div>
                 </div>
@@ -631,6 +642,7 @@
         </div>
     </div>
     <!-- Footer End -->
+
 
 
     <!-- Back to Top -->

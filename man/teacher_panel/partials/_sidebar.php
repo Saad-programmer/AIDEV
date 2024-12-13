@@ -1,15 +1,10 @@
+
 <div class="sidebar">
-    <a href="dashboard.php" class="logo">
-        <!-- <i class='bx bx-book-bookmark'></i> -->
-        <div class="logo-name">
-            <img src="../images/logooo.png" class="logo-img" alt="Logo" style="width: 100px; height: 90px; margin-right: -20px;">
-</div>  
-<div>  
-            <span style="color: blue;">AI</span>
-            <span style="color: blue;">&</span>
-            <span style="color: blue;">DEV</span>
-        </div>
-    </a>
+<a href="dashboard.php" class="logo">
+    <div class="logo-name">
+        <img src="../../img/icon.png" alt="Logo" style="height: 200px; width: 200px; max-width: none; right: 100px; top: -100px;">
+    </div>  
+</a>
     
     <ul class="side-menu-opener">
         <!-- <li>
@@ -23,9 +18,8 @@
         <li><a href="student.php"><i class='bx bxs-user-detail'></i>Users</a></li>
         <!-- <li><a href="subjects.php"><i class='bx bx-book-bookmark'></i>Subjects</a></li> -->
         <li><a href="noticeboard.php"><i class='bx bxs-bookmark'></i>Notice Board</a></li>
-        <li><a href="upload.php"><i class='bx bxs-file-blank'></i>Upload Syllabus</a></li>
         <li><a href="syllabus.php"><i class='bx bxs-file-blank'></i>Syllabus</a></li>
-        <li><a href="notes.php"><i class='bx bx-note'></i>Notes</a></li>
+        <li><a href="event/from.php"><i class='bx bx-file-blank'></i>Events</a></li>
         <li><a href="settings.php"><i class='bx bx-cog'></i>Settings</a></li>
     </ul>
     <ul class="side-menu">
@@ -52,4 +46,17 @@
             </div>
         </div>
     </div>
+    <style>
+        .sidebar .logo-name img {
+            display: flex;
+            justify-content: center; /* Centers the logo horizontally */
+            padding: 0;
+            margin: 0;
+}
+
+.sidebar {
+    width: 250px; /* Ensure the sidebar is wide enough */
+}
+
+    </style>
 </div>

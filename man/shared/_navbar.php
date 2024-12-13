@@ -2,7 +2,6 @@
   <div class="container">
     <div class="logo">
       <a href="./index.php">
-        <img src="capp.png" alt="Logo" />
       </a>
       <a href="./index.php">
         <h3>SPACE MANAGEMENT</h3>

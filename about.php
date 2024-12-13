@@ -19,6 +19,8 @@
         rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
@@ -30,7 +32,7 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style2.css" rel="stylesheet">
 </head>
 
 <body>
@@ -47,8 +49,8 @@
     <!-- Navbar Start -->
     <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
         <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
-            <p class="m-0 fw-bold" style="font-size: 25px;"><img src="img/icon.png" alt="" height="50px">AI&<span
-                    style="color: #5a08dd;">DEV Community</span></p>
+            <img src="img/icon.png" alt="" height="200px"><span
+                    style="color: #5a08dd;"></span>
         </a>
         <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
             style="border: none;">
@@ -58,6 +60,7 @@
             <div class="navbar-nav ms-auto p-4 p-lg-0">
                 <a href="index.php" class="nav-item nav-link active">Home</a>
                 <a href="about.php" class="nav-item nav-link">About</a>
+                <a href="/PLAT/man/admin_panel/event/event1.php" class="nav-item nav-link">Events</a>
                 <a href="courses.php" class="nav-item nav-link">Courses</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
@@ -97,69 +100,59 @@
 
     <!-- About Start -->
     <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5">
-
-                <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.3s">
-                    <h6 class="section-title bg-white text-start pe-3">About Us</h6>
-                    <h1 class="mb-4" style="color: #5a08dd;">Welcome to AI&DEV</h1>
-                    <p class="mb-4">
-                        At AI&DEV, we believe in accessible, innovative learning experiences that adapt to your
-                        schedule and learning style. Join us in embracing the future of education and unlock your
-                        potential with our immersive online courses.
+    <div class="container">
+        <div class="row g-5">
+            <div id="about-section" class="col-lg-12 wow fadeInUp" data-wow-delay="0.3s">
+                <h1 class="mb-4" style="color: #00AEEF; text-align:center">Welcome to AI&DEV</h1>
+                <div class="paragraph-group card">
+                    <p class="card-content mb-4">
+                        At AI&DEV, we believe in accessible, innovative learning experiences that adapt to your schedule and learning style.
                     </p>
-                    <p class="mb-4">Welcome to AI&DEV, where learning knows no boundaries. Our mission
-                        is to empower individuals worldwide through accessible and innovative education. Here's what
-                        sets us apart:</p>
-
-                    <h3 class="mb-4">Our Vision</h3>
-                    <p class="mb-4">At AI&DEV Space, we envision a world where learning is accessible to everyone,
-                        regardless of their location, background, or circumstances. We strive to break barriers and make
-                        education a transformative and inclusive experience for all.</p>
+                    <p class="card-content mb-4">
+                        Join us in embracing the future of education and unlock your potential with our immersive online courses.
+                    </p>
+                </div> 
+                <ol type="I" class="styled-list">
+                    <li style="text-align:center"><h3 class="mb-4">Our Vision</h3></li>
+                    <div class="paragraph-group card">
+                        <p class="card-content mb-4">At AI&DEV Space, we envision a world where learning is accessible to everyone, regardless of their location, background, or circumstances...</p>
+                    </div>
 
                     <h3 class="mb-4">A Commitment to Excellence</h3>
-                    <p class="mb-4"> We are dedicated to providing top-quality education. Our team collaborates with
-                        industry experts and educators to curate courses that meet the highest standards, ensuring our
-                        learners receive valuable and up-to-date knowledge.</p>
+                    <div class="paragraph-group card">
+                        <p class="card-content mb-4"> We are dedicated to providing top-quality education. Our team collaborates with industry experts and educators...</p>
+                    </div>
 
                     <h3 class="mb-4">Empowering Learners</h3>
-
-                    <p class="mb-4">We believe in the transformative power of education. AI&DIV Space is
-                        designed to empower individuals to pursue their passions, advance their careers, and acquire new
-                        skills in a dynamic and supportive environment.</p>
+                    <div class="paragraph-group card">
+                        <p class="card-content mb-4">We believe in the transformative power of education. AI&DEV Space is designed to empower individuals...</p>
+                    </div>
 
                     <h3 class="mb-4">Innovation in Learning</h3>
-
-                    <p class="mb-4">Embracing technology, we offer innovative learning methods and tools. From
-                        interactive modules to live sessions, we're committed to providing a cutting-edge learning
-                        experience that fosters engagement and knowledge retention.</p>
+                    <div class="paragraph-group card">
+                        <p class="card-content mb-4">Embracing technology, we offer innovative learning methods and tools...</p>
+                    </div>
 
                     <h3 class="mb-4">Community-Centric Approach</h3>
-
-                    <p class="mb-4"> AI&DEV Space contains more than just courses; it's a vibrant community. We
-                        encourage collaboration, discussion, and knowledge sharing among learners, fostering an
-                        environment of growth and camaraderie.</p>
+                    <div class="paragraph-group card">
+                        <p class="card-content mb-4">AI&DEV Space contains more than just courses; it's a vibrant community...</p>
+                    </div>
 
                     <h3 class="mb-4">Diverse and Inclusive Education</h3>
-
-                    <p class="mb-4">We celebrate diversity in perspectives, cultures, and ideas. Our diverse course
-                        offerings cater to various interests and skill levels, ensuring that everyone finds a learning
-                        path that resonates with them.</p>
+                    <div class="paragraph-group card">
+                        <p class="card-content mb-4">We celebrate diversity in perspectives, cultures, and ideas. Our diverse course offerings cater to various interests and skill levels...</p>
+                    </div>
 
                     <h3 class="mb-4">Continuous Improvement</h3>
-
-                    <p class="mb-4">We are always evolving. Feedback from our learners helps us continually enhance our
-                        platform, ensuring it remains dynamic, responsive, and aligned with the evolving needs of our
-                        users.</p>
-
-                    <p class=" mt-5 mb-4">Thank you! for being a part of AI&DEV. Together, let's embark on a
-                        journey of lifelong learning and growth.</p>
-
-                </div>
-
+                    <div class="paragraph-group card">
+                        <p class="card-content mb-4">We are always evolving. Feedback from our learners helps us continually enhance our platform...</p>
+                        <p class="mt-5 mb-4">Thank you! for being a part of AI&DEV...</p>
+                    </div>
+                </ol>
             </div>
         </div>
     </div>
+</div>
     <!-- About End -->
 
 
@@ -177,30 +170,38 @@
                 </div>
                 <div class="col-lg-4 col-md-6">
                     <h4 class="text-white mb-3">Contact</h4>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Faculty Of Science BenMSICK, FSBM</p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+xxxxxxx</p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>xxxxxxx@gmail.com</p>
+                    <p class="mb-2">
+                        <i class="fa fa-map-marker-alt me-3"></i>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Faculty+of+Science+Ben+M'Sick,+FSBM" target="_blank">
+                            Faculty Of Science BenMSICK, FSBM</a>
+                    </p>
+                    <p class="mb-2">
+                        <i class="fa fa-envelope me-3"></i>
+                        <a href="mailto:aidevcommunity735@gmail.com">aidevcommunity735@gmail.com</a>
+                        </p>
                     <div class="d-flex pt-2">
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/aidev_communityfsbm"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/profile.php?id=61552792641869&mibextid=qi2Omg&rdid=gLS6MVUjcetn1w3k&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2FG6KF7b56dSLF2SYh%2F%3Fmibextid%3Dqi2Omg"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://api.whatsapp.com/send?phone=362"><i class="fab fa-whatsapp"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.tiktok.com/@ai.dev.community"><i class="fab fa-tiktok "></i></a>
+                        <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/company/ai-dev-community/"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
 
-                <div class="col-lg-4 col-md-6">
+                <div class="col-lg-3 col-md-6">
+                <div class="subscribe-container">
                     <h4 class="text-white mb-3">Subscribe to our Newsletter</h4>
-                    <p>Subscribe now and join our growing community of learners committed to lifelong education! </p>
-                    <div class="position-relative mx-auto" style="max-width: 400px;">
-                        <form action="#">
-                            <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="email"
-                                placeholder="Your email" required>
-                            <button type="submit"
-                                class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"><a
-                                    href="mailto:keertidvcorai@gmail.com">Subscribe</a></button>
+                    <p>Subscribe now and join our growing community of learners committed to lifelong education!</p>
+                    <div class="position-relative mx-auto subscribe-wrapper">
+                        <form action="subscribe.php" method="POST" id="newsletter-form" class="newsletter-form">
+                            <input class="form-control border-0 w-100 py-3 ps-4 pe-5 email-input" type="email"
+                                   placeholder="Your email" name="email" required>
+                            <button type="submit" class="btn btn-primary subscribe-button">Subscribe</button>
                         </form>
                     </div>
                 </div>
+            </div>
+
             </div>
         </div>
         <div class="container">
@@ -228,10 +229,73 @@
     <script src="lib/easing/easing.min.js"></script>
     <script src="lib/waypoints/waypoints.min.js"></script>
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script>
+    // JavaScript to add 'visible' class on scroll
+    document.addEventListener('DOMContentLoaded', () => {
+        const cards = document.querySelectorAll('.card');
+
+        const revealCards = () => {
+            cards.forEach((card) => {
+                const cardTop = card.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                if (cardTop < windowHeight - 100) {
+                    card.classList.add('visible');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealCards);
+        revealCards(); // Trigger initial reveal on load
+    });
+</script>
 
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+
+    <style>
+            /* General Styles */
+    #about-section {
+        text-align: center;
+        padding: 40px;
+        background-color: #f8f8f8;
+    }
+
+    /* Card Styling */
+    .card {
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        margin: 20px 0;
+        opacity: 0; /* Start hidden for animation */
+        transform: translateY(20px);
+        transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    /* Animation on Load */
+    .card.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Card Content Styling */
+    .card-content {
+        color: #333;
+        font-size: 1rem;
+        line-height: 1.6;
+        text-align: left;
+    }
+
+    /* Hover Effect */
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    }
+    </style>
+    <!-- Styling End -->
+
+
 </body>
 
 </html>

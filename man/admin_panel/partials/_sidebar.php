@@ -3,10 +3,8 @@
     <a href="dashboard.php" class="logo">
         <!-- <i class='bx bx-book-bookmark'></i> -->
         <div class="logo-name">
-    <img src="../images/logooo.png" class="logo-img" alt="Logo" style="width: 100px; height: 90px; margin-right: -20px;">
-    <span style="color: blue;">AI</span>
-    <span style="color: blue;">&</span>
-    <span style="color: blue;">DEV</span>
+        <img src="../../img/icon000.png" alt="Logo" style="height: 40px; width: 150px; max-width: none; position: relative; right: -20px; top: 20px; border-radius: 0;">
+    
 </div>
 
 
@@ -25,6 +23,7 @@
         <li><a href="noticeboard.php"><i class='bx bx-bookmark'></i>Notice Board</a></li>
         <li><a href="syllabus.php"><i class='bx bx-file-blank'></i>Syllabus</a></li>
         <li><a href="upload.php"><i class='bx bx-file-blank'></i>Upload Syllabus</a></li>
+        <li><a href="/PLAT/man/admin_panel/event/from.php"><i class='bx bx-file-blank'></i>Events</a></li>
         <li><a href="settings.php"><i class='bx bx-cog'></i>Settings</a></li>
     </ul>
     <ul class="side-menu">
@@ -55,21 +54,7 @@
 
 <body>
     <style>
-.logo-name {
-    display: flex;
-    align-items: center; /* Aligns items vertically in the center */
-}
 
-.logo-img {
-    width: 500px; /* Adjust the width as needed */
-    height: 60px; /* Maintains the aspect ratio */
-    margin-right: 10px; /* Space between the logo and the text */
-}
-
-.blue-text {
-    color: blue;
-    font-size: 20px; /* Adjust the font size as needed */
-}
 </style>
 
 </body>

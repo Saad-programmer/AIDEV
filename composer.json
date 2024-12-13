@@ -1,0 +1,15 @@
+{
+    "name": "hp/plat",
+    "autoload": {
+        "psr-4": {
+            "Hp\\Plat\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Saad",
+            "email": "saadaityahiasaw789@gmail.com"
+        }
+    ],
+    "require": {}
+}
