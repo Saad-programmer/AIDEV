@@ -23,7 +23,7 @@
 
             if (mysqli_query($sqli, $query)) {
                 echo "<script>alert('Registration successful');</script>";
-                header("Location: index.php"); // Redirect to a success page
+                header("Location: ../../index.php"); // Redirect to a success page
             } else {
                 echo "<script>alert('Error: " . mysqli_error($sqli) . "');</script>";
             }
@@ -366,7 +366,7 @@
                     <div class="formbg">
                         <div class="formbg-inner padding-horizontal--48">
                             <span class="padding-bottom--15">Create a New Account</span>
-                            <form id="stripe-signup" method="POST" action="signup.php">
+                            <form id="stripe-signup" method="POST">
                                 <div class="field padding-bottom--24">
                                     <label for="name">Name</label>
                                     <input type="text" name="name" placeholder="Complete name..." required>

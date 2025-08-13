@@ -77,7 +77,7 @@ if (!isset($_SESSION['Aname'])) {
                 <?php
                 $host = "localhost";
                 $dbuser = "root";
-                $dbpass = "vijai@123";
+                $dbpass = "";
                 $dbase = "enigma";
 
                 $dbc = mysqli_connect($host, $dbuser, $dbpass, $dbase)

@@ -58,15 +58,15 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto p-4 p-lg-0">
-                <a href="index.php" class="nav-item nav-link active">Home</a>
-                <a href="about.php" class="nav-item nav-link">About</a>
-                <a href="/PLAT/man/admin_panel/event/event1.php" class="nav-item nav-link">Events</a>
+                <a href="index.php" class="nav-item nav-link">Home</a>
+                <a href="about.php" class="nav-item nav-link active">About</a>
+                <a href="event1.php" class="nav-item nav-link">Events</a>
                 <a href="courses.php" class="nav-item nav-link">Courses</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                     <div class="dropdown-menu fade-down m-0">
                         <a href="team.php" class="dropdown-item">Our Team</a>
-                        <a href="testimonial.php" class="dropdown-item">Testimonial</a>
+                        <a href="projects.php" class="dropdown-item">Projects</a>
 
                     </div>
                 </div>
@@ -81,78 +81,92 @@
     <!-- Navbar End -->
 
     <!-- Header Start -->
-    <div class="container-fluid bg-primary py-5 mb-5 page-header">
-        <div class="container py-5">
-            <div class="row justify-content-center">
-                <div class="col-lg-10 text-center">
-                    <h1 class="display-3 text-white animated slideInDown">About Us</h1>
-                    <nav aria-label="breadcrumb">
-                        <ol class="breadcrumb justify-content-center">
-                            <li class="breadcrumb-item"><a class="text-white" href="index.php">Home</a></li>
-                            <li class="breadcrumb-item text-white active" aria-current="page">About</li>
-                        </ol>
-                    </nav>
-                </div>
+<div class="page-header" style="background: url('img/about1.jpg') no-repeat center center/cover;">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 text-center">
+                <h1 class="display-3 text-white animated slideInDown">About Us</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center">
+                        <li class="breadcrumb-item"><a class="text-white" href="index.php">Home</a></li>
+                        <li class="breadcrumb-item text-white active" aria-current="page">About</li>
+                    </ol>
+                </nav>
             </div>
         </div>
     </div>
+</div>
+
     <!-- Header End -->
 
     <!-- About Start -->
     <div class="container-xxl py-5">
     <div class="container">
-        <div class="row g-5">
-            <div id="about-section" class="col-lg-12 wow fadeInUp" data-wow-delay="0.3s">
-                <h1 class="mb-4" style="color: #00AEEF; text-align:center">Welcome to AI&DEV</h1>
-                <div class="paragraph-group card">
-                    <p class="card-content mb-4">
-                        At AI&DEV, we believe in accessible, innovative learning experiences that adapt to your schedule and learning style.
-                    </p>
-                    <p class="card-content mb-4">
-                        Join us in embracing the future of education and unlock your potential with our immersive online courses.
-                    </p>
-                </div> 
-                <ol type="I" class="styled-list">
-                    <li style="text-align:center"><h3 class="mb-4">Our Vision</h3></li>
-                    <div class="paragraph-group card">
-                        <p class="card-content mb-4">At AI&DEV Space, we envision a world where learning is accessible to everyone, regardless of their location, background, or circumstances...</p>
+        <div class="row g-5 justify-content-center text-center">
+            <div id="about-section" class="col-lg-10 wow fadeInUp" data-wow-delay="0.3s">
+                <h1 class="mb-4 text-primary">Welcome to <span class="fw-bold">AI&DEV</span></h1>
+                <div class="card p-4 shadow-sm border-0">
+                    <p class="mb-3">At <strong>AI&DEV</strong>, we believe in accessible, innovative learning experiences that adapt to your schedule and learning style.</p>
+                    <p class="mb-0">Join us in embracing the future of education and unlock your potential with our immersive online courses.</p>
+                </div>
+                
+                <div class="mt-5 text-start">
+                    <h3 class="mb-3 text-primary">Our Vision</h3>
+                    <div class="card p-4 shadow-sm border-0">
+                        <p>At <strong>AI&DEV Space</strong>, we envision a world where learning is accessible to everyone, regardless of their location, background, or circumstances.</p>
                     </div>
-
-                    <h3 class="mb-4">A Commitment to Excellence</h3>
-                    <div class="paragraph-group card">
-                        <p class="card-content mb-4"> We are dedicated to providing top-quality education. Our team collaborates with industry experts and educators...</p>
+                </div>
+                
+                <div class="mt-4 text-start">
+                    <h3 class="mb-3 text-primary">A Commitment to Excellence</h3>
+                    <div class="card p-4 shadow-sm border-0">
+                        <p>We are dedicated to providing top-quality education. Our team collaborates with industry experts and educators to craft an unparalleled learning experience.</p>
                     </div>
-
-                    <h3 class="mb-4">Empowering Learners</h3>
-                    <div class="paragraph-group card">
-                        <p class="card-content mb-4">We believe in the transformative power of education. AI&DEV Space is designed to empower individuals...</p>
+                </div>
+                
+                <div class="mt-4 text-start">
+                    <h3 class="mb-3 text-primary">Empowering Learners</h3>
+                    <div class="card p-4 shadow-sm border-0">
+                        <p>We believe in the transformative power of education. <strong>AI&DEV Space</strong> is designed to empower individuals with the knowledge and skills needed to thrive in the digital era.</p>
                     </div>
-
-                    <h3 class="mb-4">Innovation in Learning</h3>
-                    <div class="paragraph-group card">
-                        <p class="card-content mb-4">Embracing technology, we offer innovative learning methods and tools...</p>
+                </div>
+                
+                <div class="mt-4 text-start">
+                    <h3 class="mb-3 text-primary">Innovation in Learning</h3>
+                    <div class="card p-4 shadow-sm border-0">
+                        <p>Embracing technology, we integrate cutting-edge learning methods and tools to enhance your educational journey.</p>
                     </div>
-
-                    <h3 class="mb-4">Community-Centric Approach</h3>
-                    <div class="paragraph-group card">
-                        <p class="card-content mb-4">AI&DEV Space contains more than just courses; it's a vibrant community...</p>
+                </div>
+                
+                <div class="mt-4 text-start">
+                    <h3 class="mb-3 text-primary">Community-Centric Approach</h3>
+                    <div class="card p-4 shadow-sm border-0">
+                        <p><strong>AI&DEV Space</strong> is more than just a platform; it’s a vibrant community of learners, educators, and innovators working together to shape the future.</p>
                     </div>
-
-                    <h3 class="mb-4">Diverse and Inclusive Education</h3>
-                    <div class="paragraph-group card">
-                        <p class="card-content mb-4">We celebrate diversity in perspectives, cultures, and ideas. Our diverse course offerings cater to various interests and skill levels...</p>
+                </div>
+                
+                <div class="mt-4 text-start">
+                    <h3 class="mb-3 text-primary">Diverse and Inclusive Education</h3>
+                    <div class="card p-4 shadow-sm border-0">
+                        <p>We celebrate diversity in perspectives, cultures, and ideas. Our courses cater to various interests and skill levels, ensuring inclusivity for all learners.</p>
                     </div>
-
-                    <h3 class="mb-4">Continuous Improvement</h3>
-                    <div class="paragraph-group card">
-                        <p class="card-content mb-4">We are always evolving. Feedback from our learners helps us continually enhance our platform...</p>
-                        <p class="mt-5 mb-4">Thank you! for being a part of AI&DEV...</p>
+                </div>
+                
+                <div class="mt-4 text-start">
+                    <h3 class="mb-3 text-primary">Continuous Improvement</h3>
+                    <div class="card p-4 shadow-sm border-0">
+                        <p>We are always evolving. Feedback from our learners helps us continually enhance our platform to provide the best learning experience possible.</p>
                     </div>
-                </ol>
+                </div>
+                
+                <div class="mt-5 text-center">
+                    <p class="fw-bold">Thank you for being a part of <span class="text-primary">AI&DEV</span>. Together, let's shape the future of learning.</p>
+                </div>
             </div>
         </div>
     </div>
 </div>
+
     <!-- About End -->
 
 

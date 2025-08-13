@@ -40,10 +40,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             move_uploaded_file($_FILES["ins_img"]["tmp_name"], $instructorImagePath);
         }
 
+        $imageDir2="man/admin_panel/event/uploads/";
+        $imagePath2 = $imageDir2 . $_FILES["event_image"]["name"];
+        $imageDir3 ="man/admin_panel/event/uploads/"; // Directory where the images will be stored
+        $instructorImagePath2 = $imageDir3 . $_FILES["ins_img"]["name"];
+       
         // Insert data into database
         if (!empty($event_name) && !empty($event_date) && !empty($event_time) && !empty($instructor)) {
             $query = "INSERT INTO events (event_name, event_date, event_time, event_image, description, instructor, about, skill1, skill2, skill3, duration, language, level, ins_img) 
-                      VALUES ('$event_name', '$event_date', '$event_time', '$imagePath', '$description', '$instructor', '$about', '$skill1', '$skill2', '$skill3', '$duration', '$language', '$level', '$instructorImagePath')";
+                      VALUES ('$event_name', '$event_date', '$event_time', '$imagePath2', '$description', '$instructor', '$about', '$skill1', '$skill2', '$skill3', '$duration', '$language', '$level', '$instructorImagePath2')";
 
             if (mysqli_query($sqli, $query)) {
                 echo "<script>alert('Event registration successful');</script>";

@@ -1,150 +1,76 @@
 <?php
 error_reporting(0);
-  session_start();
+session_start();
 
-    use PHPMailer\PHPMailer\PHPMailer;
-    use PHPMailer\PHPMailer\Exception;
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
 
-    include('assets/config.php');
-    $response = array();
+include('assets/config.php');
 
+$response = array();
 
-    $response['status'] = '';
-    $response['message'] = '';
+if (isset($_POST['email'])) {
+    $email = mysqli_real_escape_string($conn, $_POST['email']);
 
-    if(isset($_POST['otp']) && isset($_POST['email'])){
+    // Check if the email exists in the database
+    $query = "SELECT `password` FROM `users` WHERE `email` = ?";
+    $stmt = mysqli_prepare($conn, $query);
+    mysqli_stmt_bind_param($stmt, "s", $email);
+    mysqli_stmt_execute($stmt);
+    $result = mysqli_stmt_get_result($stmt);
 
-        $email = mysqli_real_escape_string($conn, $_POST['email']);
-        $otp = mysqli_real_escape_string($conn, $_POST['otp']) . '';
+    if ($row = mysqli_fetch_assoc($result)) {
+        $password = $row['password']; // Ensure passwords are stored in plaintext (not recommended)
 
-        $generatedOtp = $_SESSION['otp'];
+        // Send password via email
+        $mail = getEmailObject($email, $password);
 
-        if($otp == $generatedOtp){
+        try {
+            $mail->send();
             $response['status'] = 'success';
-            $response['message'] = 'otp matched';
-            unset($_SESSION['otp']);
-        }else{
-            $response['status'] = 'ERROR';
-            $response['message'] = 'Invalid OTP! ';
+            $response['message'] = 'Password sent to your email.';
+        } catch (Exception $e) {
+            $response['status'] = 'error';
+            $response['message'] = 'Failed to send email.';
         }
-        
-
-    }else if(isset($_POST['password']) && isset($_POST['email'])){
-
-        $email = mysqli_real_escape_string($conn, $_POST['email']);
-        $password = mysqli_real_escape_string($conn, $_POST['password']);
-
-        $passwordHash = password_hash($password, PASSWORD_DEFAULT);
-
-        $sql = "UPDATE `users` SET `password_hash` = ? WHERE `users`.`email` = ?;";
-        $stmt2 = mysqli_prepare($conn, $sql);
-        mysqli_stmt_bind_param($stmt2, "ss",$passwordHash, $email);
-
-        $sql2 = "SELECT `id` FROM `users` WHERE `users`.`email`=?;";
-        $stmt3 = mysqli_prepare($conn, $sql2);
-        mysqli_stmt_bind_param($stmt3, "s", $email);
-        mysqli_stmt_execute($stmt3);
-        $result = mysqli_stmt_get_result($stmt3);
-
-
-        if(mysqli_stmt_execute($stmt2) && mysqli_num_rows($result) > 0){
-
-            $row = mysqli_fetch_assoc($result);
-            $_SESSION['uid'] = $row['id'];
-            $response['status'] = 'update_success';
-            $response['message'] = 'Password successfully updated';
-        }else{
-            $response['status'] = 'Error';
-            $response['message'] = 'Unable to update password...!';
-        }
-
-        mysqli_stmt_close($stmt2);
-    }
-    else if(isset($_POST['email'])){
-
-        $email = mysqli_real_escape_string($conn, $_POST['email']);
-
-        function domain_exists($email, $record = 'MX'){
-            list($user, $domain) = explode('@', $email);
-            return checkdnsrr($domain, $record);
-        }
-
-        if (filter_var($email, FILTER_VALIDATE_EMAIL) && domain_exists($email)) {  
-
-            $query = "SELECT * FROM `users` WHERE `email`=?;";
-            $stmt = mysqli_prepare($conn, $query);
-            mysqli_stmt_bind_param($stmt, "s", $email);
-            mysqli_stmt_execute($stmt);
-            $result = mysqli_stmt_get_result($stmt);
-
-            if(mysqli_num_rows($result) > 0){
-                $response['status'] = 'success';
-
-                $OTP = generateOTP();
-                $mail = getEmailObject($email, $OTP);
-
-                try {
-                    $mail->send();
-                    $response['status'] = 'success';
-                    $response['email'] = $email . '';
-                    $_SESSION['otp'] = $OTP . "";
-                } catch (Exception $e) {
-                    $response['status'] = 'ERROR';
-                    $response['message'] = 'Something went wrong!';
-                }
-
-              
-            }else{
-                $response['status'] = 'ERROR';
-                $response['message'] = 'Email not found!';
-            }
-            mysqli_stmt_close($stmt);
-          } else {
-            $response['status'] = 'ERROR';
-            $response['message'] = 'Invalid email!';
-          }
-    }else{
-        $response['status'] = 'ERROR';
-        $response['message'] = 'Somehing went wrong!';
+    } else {
+        $response['status'] = 'error';
+        $response['message'] = 'Email not found.';
     }
 
-    echo json_encode($response);
-
-function generateOTP(){
-    return rand(100000, 999999);
+    mysqli_stmt_close($stmt);
+} else {
+    $response['status'] = 'error';
+    $response['message'] = 'Invalid request.';
 }
 
-function getEmailObject($reciever, $otp){
-    
+echo json_encode($response);
+
+function getEmailObject($receiver, $password)
+{
     require 'phpmailer/src/Exception.php';
     require 'phpmailer/src/PHPMailer.php';
     require 'phpmailer/src/SMTP.php';
-    
-    
-    $title = 'OTP Verification email';
-    $message = '<h3>OTP Verification email</h3><p>Your one time password is <b>'.$otp.'</b>. Stay connected with Us.</p><p>This email is computer generated so please do not reply this email.</p>';
-    
+
+    $title = 'Your Account Password';
+    $message = "<h3>Password Recovery</h3><p>Your password is: <b>$password</b></p><p>Do not share this with anyone.</p>";
+
     $mail = new PHPMailer(true);
-    
     $mail->isSMTP();
     $mail->Host = 'smtp.gmail.com';
     $mail->SMTPAuth = true;
     $mail->Username = 'erp.schoolmanagementsystem@gmail.com';
     $mail->Password = 'whqbysomdhdjthvr'; 
-    $mail->SMTPSecure = 'tls';  
+    $mail->SMTPSecure = 'tls';
     $mail->Port = 587;
-    
-    $mail->setFrom('erp.schoolmanagementsystem@gmail.com');
-    $mail->addAddress(''.$reciever);
-  
+
+    $mail->setFrom('erp.schoolmanagementsystem@gmail.com', 'School Management');
+    $mail->addAddress($receiver);
+
     $mail->isHTML(true);
-    
     $mail->Subject = $title;
     $mail->Body = $message;
 
     return $mail;
 }
 ?>
-
-
-

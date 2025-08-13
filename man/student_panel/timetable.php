@@ -198,7 +198,7 @@ $result = mysqli_query($sqli, $query);
 <aside class="sidebar">
     <a href="index.php"><span class="material-icons-sharp">home</span>Home</a>
     <a href="timetable.php"><span class="material-icons-sharp">today</span>Timetable</a>
-    <a href="exam.php"><span class="material-icons-sharp">grid_view</span>Exams</a>
+    <a href="exam.php"><span class="material-icons-sharp">grid_view</span>APPS</a>
     <a href="workspace.php"><span class="material-icons-sharp">description</span>Workspace</a>
 </aside>
 

@@ -75,8 +75,7 @@
 </head>
 <body>
     <header>
-        <div class="logo">
-        <h2>AI<span class="danger">&</span>DEV</h2>
+        
     </div>
         <div class="logo-name">
         <img src="../images/logooo.png" alt="Logo" style="width: 100px; height: 90px; margin-right: -50px;">
@@ -104,13 +103,11 @@
                 <h3>Change Password</h3>
             </a>
             <a href="logout.php">
-                <span class="material-icons-sharp">logout</span>
+                <span class="material-icons-sharp"></span>
                 <h3>Logout</h3>
             </a>
         </div>
-        <div id="profile-btn" style="display: none;">
-            <span class="material-icons-sharp">person</span>
-        </div>
+
         <div class="theme-toggler">
             <span class="material-icons-sharp active">light_mode</span>
             <span class="material-icons-sharp">dark_mode</span>

@@ -23,7 +23,7 @@
 
             if (mysqli_query($sqli, $query)) {
                 echo "<script>alert('Registration successful');</script>";
-                header("Location: index.php"); // Redirect to a success page
+                header("Location: ../../index.php"); // Redirect to a success page
             } else {
                 echo "<script>alert('Error: " . mysqli_error($sqli) . "');</script>";
             }

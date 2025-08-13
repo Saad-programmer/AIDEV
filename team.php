@@ -61,15 +61,15 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto p-4 p-lg-0">
-                <a href="index.php" class="nav-item nav-link active">Home</a>
+                <a href="index.php" class="nav-item nav-link">Home</a>
                 <a href="about.php" class="nav-item nav-link">About</a>
-                <a href="/PLAT/man/admin_panel/event/event1.php" class="nav-item nav-link">Events</a>
+                <a href="event1.php" class="nav-item nav-link">Events</a>
                 <a href="courses.php" class="nav-item nav-link">Courses</a>
                 <div class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Pages</a>
                     <div class="dropdown-menu fade-down m-0">
-                        <a href="team.php" class="dropdown-item">Our Team</a>
-                        <a href="testimonial.php" class="dropdown-item">Testimonial</a>
+                        <a href="team.php" class="dropdown-item active">Our Team</a>
+                        <a href="projects.php" class="dropdown-item">Projects</a>
 
                     </div>
                 </div>
@@ -86,8 +86,9 @@
 
 
     <!-- Header Start -->
-    <div class="container-fluid bg-primary py-5 mb-5 page-header">
-        <div class="container py-5">
+    <div class="container-fluid bg-primary py-5 mb-5 page-header img-fluid" style="background: url('img/innov.jpg') no-repeat center center/cover;">
+        <div class=" top-0 start-0 w-100 h-100 d-flex align-items-center"
+                    style="background: rgba(24, 29, 56, .7);">
             <div class="row justify-content-center">
                 <div class="col-lg-10 text-center">
                     <h1 class="display-3 text-white animated slideInDown">Our Team</h1>
@@ -302,49 +303,32 @@
         </div>
     </div>
     
-    <button class="button" id="openDocBtn">CLUB DOC</button>
+    <style>
+    .button {
+        background-color: #00AEEF;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+    }
 
+    .button:hover {
+        background-color: #007bbd;
+        transform: scale(1.05);
+    }
+</style>
+<script>
+    function openDoc(){
+        window.open(PLAT/upload/AIDEV.pdf,'_blank','width=800',heigh='600');
+    }
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
 
-<script>
-    document.getElementById('openDocBtn').addEventListener('click', function() {
-        // Open a small window
-        var windowContent = window.open('', 'pdfWindow', 'width=600,height=400');
 
-        // Add a container for the PDF to be rendered inside the new window
-        windowContent.document.write('<html><head><title>CLUB DOC</title></head><body><canvas id="pdfCanvas"></canvas></body></html>');
-        windowContent.document.close(); // Close the document to render the canvas
-
-        // URL of your PDF (you can replace this with your own URL)
-        var pdfUrl = 'upload/AIDEV.pdf'; // Replace with your actual PDF URL
-
-        // Function to render the PDF into the new window
-        var pdfjsLib = window.pdfjsLib;
-
-        pdfjsLib.getDocument(pdfUrl).promise.then(function(pdf) {
-            // Get the first page
-            pdf.getPage(1).then(function(page) {
-                var scale = 1.5;
-                var viewport = page.getViewport({ scale: scale });
-
-                // Set up the canvas to render the PDF
-                var canvas = windowContent.document.getElementById('pdfCanvas');
-                var context = canvas.getContext('2d');
-                canvas.height = viewport.height;
-                canvas.width = viewport.width;
-
-                // Render the page into the canvas
-                page.render({
-                    canvasContext: context,
-                    viewport: viewport,
-                    textLayer: true // Ensures the text is rendered and selectable
-                });
-            });
-        }).catch(function(error) {
-            console.error('Error loading PDF: ' + error);
-        });
-    });
-</script>
 
     <!-- Footer Start -->
     <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">

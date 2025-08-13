@@ -6,7 +6,7 @@ if (!isset($_SESSION['Aname'])) {
     $host = "localhost";
     $dbuser = "root";
     $dbpass = "";
-    $dbase = "collagespace";
+    $dbase = "enigma";
     $dbc = mysqli_connect($host, $dbuser, $dbpass, $dbase)
         or die("Unable to select database");
     $q1 = "SELECT COUNT('uid') AS u FROM users";

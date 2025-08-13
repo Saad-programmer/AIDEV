@@ -1,6 +1,50 @@
-<?php include("../assets/noSessionRedirect.php"); ?>
+<?php
+include("../assets/noSessionRedirect.php");
+include("./verifyRoleRedirect.php");
+include("connect.php");
 
-<?php include("./verifyRoleRedirect.php"); ?>
+session_start();
+$user_id = $_SESSION['uid'];
+
+// Handle join/disjoin actions
+if (isset($_GET['action']) && isset($_GET['id'])) {
+    $action = $_GET['action'];
+    $event_id = $_GET['id'];
+
+    if ($action == 'join') {
+        // Fetch event details from the events table
+        $event_query = "SELECT event_name, event_date FROM events WHERE id = ?";
+        $stmt = $conn->prepare($event_query);
+        $stmt->bind_param("i", $event_id);
+        $stmt->execute();
+        $result = $stmt->get_result();
+
+        if ($result->num_rows > 0) {
+            $event_data = $result->fetch_assoc();
+            $event_name = $event_data['event_name'];
+            $event_date = $event_data['event_date'];
+
+            // Insert into event_participants table
+            $insert_sql = "INSERT INTO event_participants (event_id, event_name, event_date, user_id) VALUES (?, ?, ?, ?)";
+            $stmt = $conn->prepare($insert_sql);
+            $stmt->bind_param("isss", $event_id, $event_name, $event_date, $_SESSION['uid']);
+            $stmt->execute();
+
+        }
+        $stmt->close();
+        header("Location: " . $_SERVER['PHP_SELF']);
+        exit();
+    } elseif ($action == 'disjoin') {
+        $delete_sql = "DELETE FROM event_participants WHERE event_id = ? AND user_id = ?";
+        $stmt = $conn->prepare($delete_sql);
+        $stmt->bind_param("ii", $event_id, $user_id);
+        $stmt->execute();
+        $stmt->close();
+        header("Location: " . $_SERVER['PHP_SELF']);
+        exit();
+    }
+}
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -14,7 +58,6 @@
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
 
     <style type="text/css">
         .container main .subjects .eg #piechart {
@@ -30,53 +73,39 @@
         }
 
         @media screen and (max-width: 700px) {
-            .container main .subjects .eg #piechart {
+           .cantainer2 .container main .subjects .eg #piechart {
                 width: 250px;
                 height: 200px;
                 padding-left: 0%;
                 padding-right: 0%;
-                
             }
             .container main .subjects{
                 margin-left: 4%;
             }
             .leaves{
                 width: 106%;
-                /*margin-left: 5%;*/
                 font-size: 10px;
                 padding-right: 0;
             }
-
         }
 
         #myInput {
             background-image: url('search.svg');
-            /* Add a search icon to input */
             background-position: 5px 2px;
-            /* Position the search icon */
             background-repeat: no-repeat;
-            /* Do not repeat the icon image */
             width: 80%;
-            /* Full-width */
             font-size: 16px;
-            /* Increase font-size */
             padding: 12px 20px 12px 40px;
-            /* Add some padding */
             border: 1px solid #ddd;
-            /* Add a grey border */
             margin-bottom: 12px;
-            /* Add some space below the input */
             border-radius: 40px;
             position: relative;
         }
 
         #myTable {
             width: 80%;
-            /* Full-width */
             border: 1px solid #ddd;
-            /* Add a grey border */
             font-size: 15px;
-            /* Increase font-size */
             border-radius: 40px;
             position: relative;
         }
@@ -89,15 +118,11 @@
         #myTable th,
         #myTable td {
             text-align: center;
-            /* Left-align text */
             padding: 12px;
-            /* Add padding */
             border-radius: 16px;
         }
 
-
         #myTable tr {
-            /* Add a bottom border to all table rows */
             border-bottom: 1px solid #ddd;
             border-radius: 40px;
             text-align: center;
@@ -105,7 +130,6 @@
 
         #myTable tr.header,
         #myTable tr:hover {
-            /* Add a grey background color to the table header and on hover */
             background-color: #f1f1f1;
         }
 
@@ -121,9 +145,45 @@
                 margin: 0%;
             }
             .large-image {
-            width: 8000px; /* Adjust the width */
-            height: 1000px; /* Keeps the aspect ratio */
+            width: 8000px;
+            height: 1000px;
             }
+        }
+
+        .saad {
+            max-width: 600px;
+            width: 100%;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .table-container {
+            overflow-x: auto;
+            border-radius: 8px;
+        }
+        .saad:hover{
+            background-color: #f1f1f1;
+        }
+        td, th{
+            text-align:center;
+            vertical-align:middle;
+        }
+        .table td{
+            text-align:center;
+        }
+        .actions a {
+            display: inline-block;
+            padding: 8px 12px;
+            margin: 4px;
+            color: #fff;
+            text-decoration: none;
+            background-color:rgb(47, 50, 211);
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        .actions a:hover {
+            background-color:rgb(127, 165, 23);
         }
     </style>
 </head>
@@ -131,11 +191,11 @@
 <body>
     <header>
         <div class="logo" title="University Management System">
-        <img src="../../img/icon000.png" alt="Logo" style="height: 40px; width: 150px; max-width: none; right: 100px; top: -100px;">
-            <h2><span class="danger"></span></h2>
+            <img src="../images/this.jpg" alt="Logo" class="large-image">
+            <h2>AI<span class="danger">&</span>DEV</h2>
         </div>
         <div class="navbar">
-        <a href="index.php">
+            <a href="index.php">
                 <span class="material-icons-sharp">home</span>
                 <h3>Home</h3>
             </a>
@@ -153,7 +213,7 @@
                 <h3>Change Password</h3>
             </a>
             <a href="logout.php">
-                <span class="material-icons-sharp" onclick="">logout</span>
+                <span class="material-icons-sharp">logout</span>
                 <h3>Logout</h3>
             </a>
         </div>
@@ -164,94 +224,130 @@
             <span class="material-icons-sharp active">light_mode</span>
             <span class="material-icons-sharp">dark_mode</span>
         </div>
-
     </header>
     <div class="container">
         <aside>
             <div class="profile">
                 <div class="top">
                     <?php
-
-                    $id = $_SESSION['uid'];
-                    $query_sql = "SELECT * FROM students WHERE id='$id'";
+                    $query_sql = "SELECT * FROM students WHERE id='$user_id'";
                     $result = mysqli_query($conn, $query_sql);
                     $row = $result->fetch_assoc();
                     echo "<div class='profile-photo'>
                         <img src='../studentUploads/" . $row['image'] . "'>
                     </div>";
                     ?>
-
                     <div class="info">
                         <?php
-                        session_start();
-                        $id = $_SESSION['uid'];
-                        $query = "select * from students where id='$id'";
+                        $query = "SELECT * FROM students WHERE id='$user_id'";
                         $result = $conn->query($query);
                         if ($result->num_rows > 0) {
                             while ($row = $result->fetch_assoc()) {
-                                echo "
-                            <p>Hey, <b>" . $row["fname"] . "</b> </p>
-                        <small class='text-muted'><b>ID&nbsp;:&nbsp;</b>" . $row["id"] . "</small>";
+                                echo "<p>Hey, <b>" . $row["fname"] . "</b> </p>
+                                <small class='text-muted'><b>ID&nbsp;:&nbsp;</b>" . $row["id"] . "</small>";
                             }
                         }
                         ?>
-
                     </div>
                 </div>
                 <div class="about">
                     <?php
-                    $query = "select * from students where id='$id'";
+                    $query = "SELECT * FROM students WHERE id='$user_id'";
                     $result = $conn->query($query);
                     if ($result->num_rows > 0) {
                         while ($row = $result->fetch_assoc()) {
                             echo "<p><h5>Class : " . $row["class"] . "</h5></p>
-                    <p>Section " . $row["section"] . "</p>
-                    <h5>DOB</h5>
-                    <p>" . $row["dob"] . "</p>
-                    <h5>Contact</h5>
-                    <p>" . $row["phone"] . "</p>
-                    <h5>Email</h5>
-                    <p>" . $row["email"] . "</p>
-                    <h5>Address</h5>
-                    <p>" . $row["address"] . "</p>";
+                            <p>Section " . $row["section"] . "</p>
+                            <h5>DOB</h5>
+                            <p>" . $row["dob"] . "</p>
+                            <h5>Contact</h5>
+                            <p>" . $row["phone"] . "</p>
+                            <h5>Email</h5>
+                            <p>" . $row["email"] . "</p>
+                            <h5>Address</h5>
+                            <p>" . $row["address"] . "</p>";
                         }
                     }
-
                     ?>
                 </div>
             </div>
         </aside>
 
         <main>
-    <div class="leaves" style="margin-top: 20px;">
-        <h2>Syllabus</h2>
-        <?php
-        $id = $_SESSION['uid'];
-        $query_sql = "SELECT * FROM students WHERE id='$id'";
-        $result = mysqli_query($conn, $query_sql);
-        $row = $result->fetch_assoc();
-        $class = $row['class'];
+            <div class="leaves" style="margin-top: 20px;">
+                <h2>Syllabus</h2>
+                <?php
+                $query_sql = "SELECT * FROM students WHERE id='$user_id'";
+                $result = mysqli_query($conn, $query_sql);
+                $row = $result->fetch_assoc();
+                $class = $row['class'];
 
-        $sql2 = "SELECT * FROM syllabus WHERE class='$class'";
-        $result2 = mysqli_query($conn, $sql2);
-        // Loop through the results and display them, no need for a condition
-        while ($row2 = $result2->fetch_assoc()) {
-            echo "<div class='teacher'>
-                <div class='profile-photo'>
-                    <a href='../syllabusUploads/" . $row2['file'] . "'>
-                        <img src='./images/profile-2.png' alt=''>
-                </div>
-                <div class='info'>
-                    <h3>" . $row2['subject'] . "</h3>
-                    <small class='text-muted'>Download or View</small>
-                    </a>
-                </div>
-            </div>";
-        }
-        ?>
-    </div>
-</main>
+                $sql2 = "SELECT * FROM syllabus WHERE class='$class'";
+                $result2 = mysqli_query($conn, $sql2);
+                while ($row2 = $result2->fetch_assoc()) {
+                    echo "<div class='teacher'>
+                        <div class='profile-photo'>
+                            <a href='../syllabusUploads/" . $row2['file'] . "'>
+                                <img src='./images/profile-2.png' alt=''>
+                        </div>
+                        <div class='info'>
+                            <h3>" . $row2['subject'] . "</h3>
+                            <small class='text-muted'>Download or View</small>
+                            </a>
+                        </div>
+                    </div>";
+                }
+                ?>
+            </div>
 
+            <?php
+            $query = "SELECT * FROM events";
+            $result = mysqli_query($conn, $query);
+            ?>
+
+            <div class="container2">
+                <h1>Available Events</h1>
+                <div class="table-container">
+                    <table class="saad">
+                        <thead>
+                            <tr>
+                                <th>Event Name</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Instructor</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <?php while ($row = mysqli_fetch_assoc($result)) { ?>
+                                <tr>
+                                    <td><?php echo htmlspecialchars($row['event_name']); ?></td>
+                                    <td><?php echo htmlspecialchars($row['event_date']); ?></td>
+                                    <td><?php echo htmlspecialchars($row['event_time']); ?></td>
+                                    <td><?php echo htmlspecialchars($row['instructor']); ?></td>
+                                    <td class="actions">
+                                        <?php
+                                        $check_joined = "SELECT * FROM event_participants WHERE event_id = ? AND user_id = ?";
+                                        $stmt = $conn->prepare($check_joined);
+                                        $stmt->bind_param("ii", $row['id'], $user_id);
+                                        $stmt->execute();
+                                        $result_check = $stmt->get_result();
+
+                                        if ($result_check->num_rows > 0) {
+                                            echo '<a href="?id=' . $row['id'] . '&action=disjoin" onclick="return confirm(\'Are you sure you want to leave this event?\');">Disjoin</a>';
+                                        } else {
+                                            echo '<a href="?id=' . $row['id'] . '&action=join" onclick="return confirm(\'Are you sure you want to join this event?\');">Join</a>';
+                                        }
+                                        $stmt->close();
+                                        ?>
+                                    </td>
+                                </tr>
+                            <?php } ?>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
 
         <div class="right">
             <div class="announcements">
@@ -259,38 +355,31 @@
                 <div class="updates">
                     <div class="message">
                         <?php
-$id = $_SESSION['uid'];
-$query_sql2 = "SELECT * FROM students WHERE id='$id'";
-$result = mysqli_query($conn, $query_sql2);
-$row = $result->fetch_assoc();
-$class = $row['class'];
+                        $query_sql2 = "SELECT * FROM students WHERE id='$user_id'";
+                        $result = mysqli_query($conn, $query_sql2);
+                        $row = $result->fetch_assoc();
+                        $class = $row['class'];
 
-$sql_query = "SELECT * FROM notice WHERE (role = 'student' AND class='$class') OR (role = 'all' OR role='') ORDER BY s_no DESC LIMIT 3";
-$result = mysqli_query($conn, $sql_query);
-if ($result->num_rows > 0) {
-    while ($row = $result->fetch_assoc()) {
-        echo "<p> <b>" . $row['title'] . "</b> <br>" . $row['body'] . "<br></p>";
-        if ($row['file'] != null) {
-            echo "<a href='../noticeUploads/" . $row['file'] . "'><img src='file.svg' height='30px' width='30px'><p style='color:red;'>View Notice</p></a>";
-        }
-        echo "<small class='text-muted'><b>" . $row['timestamp'] . "</b></small><hr><br>";
-    }
-}
-?>
-
-
-
+                        $sql_query = "SELECT * FROM notice WHERE (role = 'student' AND class='$class') OR (role = 'all' OR role='') ORDER BY s_no DESC LIMIT 3";
+                        $result = mysqli_query($conn, $sql_query);
+                        if ($result->num_rows > 0) {
+                            while ($row = $result->fetch_assoc()) {
+                                echo "<p> <b>" . $row['title'] . "</b> <br>" . $row['body'] . "<br></p>";
+                                if ($row['file'] != null) {
+                                    echo "<a href='../noticeUploads/" . $row['file'] . "'><img src='file.svg' height='30px' width='30px'><p style='color:red;'>View Notice</p></a>";
+                                }
+                                echo "<small class='text-muted'><b>" . $row['timestamp'] . "</b></small><hr><br>";
+                            }
+                        }
+                        ?>
                     </div>
-
                 </div>
             </div>
 
             <div class="leaves">
                 <h2>Feedbacks</h2>
                 <?php
-                $id = $_SESSION['uid'];
-
-                $sql2 = "SELECT * FROM `feedback` WHERE `receiver_id`='$id' LIMIT 5";
+                $sql2 = "SELECT * FROM `feedback` WHERE `receiver_id`='$user_id' LIMIT 5";
                 $result2 = mysqli_query($conn, $sql2);
                 if ($result2->num_rows > 0) {
                     while ($row2 = $result2->fetch_assoc()) {
@@ -298,7 +387,7 @@ if ($result->num_rows > 0) {
                         $formattedDate = date('d M, Y', strtotime($timestamp));
 
                         $senderId = $row2['sender_id'];
-                        $tableName = ($senderId >= 1000) ? 'admins' : 'teachers'; 
+                        $tableName = ($senderId >= 1000) ? 'admins' : 'teachers';
                         $sql = "SELECT `fname`, `lname` FROM `$tableName` WHERE id = '$senderId' LIMIT 1";
 
                         $result = mysqli_query($conn, $sql);
@@ -321,21 +410,17 @@ if ($result->num_rows > 0) {
                             </div>
                         </div>";
                     }
-                }else{
+                } else {
                     echo "<div class='teacher'>
                     <div class='info' style='width: 100%;'>
                         <p class='text-muted para-text'>
                         <i class='bx bxs-chat' ></i>
                        No Feedbacks</p>
-                       
                     </div>
                 </div>";
                 }
                 ?>
-
-
             </div>
-
         </div>
     </div>
 
@@ -344,26 +429,20 @@ if ($result->num_rows > 0) {
         let presentPer = 30;
         let absentPer = 70;
 
-
         document.addEventListener("DOMContentLoaded", function() {
             fetch("fetchAttendencePercentage.php", {
                     method: "POST",
                 })
                 .then(response => response.json())
                 .then(data => {
-
-
                     if (data['status'] === "success") {
                         presentPer = parseFloat(data['present']);
                         absentPer = parseFloat(data['absent']);
-
-
 
                         google.charts.load("current", {
                             packages: ["corechart"]
                         });
                         google.charts.setOnLoadCallback(drawChart);
-
                     } else {
                         alert("Something went wrong!");
                     }
@@ -372,7 +451,6 @@ if ($result->num_rows > 0) {
                     console.error("error" + error)
                 })
         });
-
 
         function drawChart() {
             var data = google.visualization.arrayToDataTable([
@@ -393,9 +471,7 @@ if ($result->num_rows > 0) {
         }
     </script>
 
-
     <script type="text/javascript" src="app.js"></script>
-    <!-- <script type="text/javascript" src="timeTable.js"></script> -->
     <script type="text/javascript" src="index.js"></script>
 </body>
 

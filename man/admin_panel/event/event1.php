@@ -53,19 +53,14 @@ $result = $conn->query($sql);
 
 <body>
     <!-- Spinner Start -->
-    <div id="spinner"
-        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
-    </div>
+
     <!-- Spinner End -->
 
 
     <!-- Navbar Start -->
     <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top" style="padding: 0.5rem 1rem; height: 50px;">
     <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
-            <img src="/PLAT/img/icon.png" alt="" height="200px"><span
+            <img src="img/icon.png" alt="" height="200px"><span
                     style="color: #5a08dd;"></span>
         </a>
         <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
@@ -74,30 +69,31 @@ $result = $conn->query($sql);
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto p-4 p-lg-0">
-                <a href="/PLAT/index.php" class="nav-item nav-link active">Home</a>
-                <a href="/PLAT/about.php" class="nav-item nav-link">About</a>
-                <a href="/PLAT/courses.php" class="nav-item nav-link">Courses</a>
-                <a href="/PLAT/man/admin_panel/event/events1.php" class="nav-item nav-link">Events</a>
+                <a href="index.php" class="nav-item nav-link">Home</a>
+                <a href="about.php" class="nav-item nav-link">About</a>
+                <a href="/PLAT/man/owner_panel/event/event.php" class="nav-item nav-link active">Events</a>
+                <a href="courses.php" class="nav-item nav-link">Courses</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                     <div class="dropdown-menu fade-down m-0">
-                        <a href="/PLAT/team.php" class="dropdown-item">Our Team</a>
-                        <a href="/PLAT/testimonial.php" class="dropdown-item">Testimonial</a>
-
+                        <a href="team.php" class="dropdown-item">Our Team</a>
+                        <a href="projects.php" class="dropdown-item">Projects</a>
                     </div>
                 </div>
-                <a href="/PLAT/contact.php" class="nav-item nav-link">Contact</a>
-                <a href="/PLAT/man/login.php" class="nav-item nav-link"><i class="fa fa-user"></i></a>
+                <a href="contact.php" class="nav-item nav-link">Contact</a>
+                <a href="man/login.php" class="nav-item nav-link"><i class="fa fa-user"></i></a>
                 <a href="#" class="nav-item nav-link">
-                    <div id="google_translate_element"></div>
+                <div id="google_translate_element">
+                </div>
                 </a>
             </div>
+        </div>
         </div>
     </nav>
     <!-- Navbar End -->
 
     <!-- Header Start -->
-    <div class="container-fluid bg-primary py-5 mb-5 page-header">
+    <div class="page-header" style="background: url('img/event.png') no-repeat center center/cover;">
         <div class="container py-5">
             <div class="row justify-content-center">
                 <div class="col-lg-10 text-center">
@@ -126,7 +122,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat1.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat1.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center">Microsoft Excel</a>
@@ -136,7 +132,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat2.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat2.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center"> AWS</a>
@@ -146,7 +142,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat3.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat3.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center">Python</a>
@@ -156,7 +152,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat4.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat4.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center">Java</a>
@@ -166,7 +162,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat5.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat5.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center">Web Design</a>
@@ -176,7 +172,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat6.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat6.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center">Web Development</a>
@@ -186,7 +182,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat7.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat7.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center">MySQL</a>
@@ -196,7 +192,7 @@ $result = $conn->query($sql);
                 <div class="col-lg-3 col-md-6  text-center">
                     <div class="content shadow p-3 mb-2 wow fadeInUp" data-wow-delay="0.3s">
 
-                        <img src="/PLAT/img/cat8.png" class="img-fluid" alt="categories"></i>
+                        <img src="img/cat8.png" class="img-fluid" alt="categories"></i>
 
                         <h5 class="my-2">
                             <a href="#" class="text-center">UI/UX Design</a>

@@ -1,0 +1,2356 @@
+.
+├── 404
+│   ├── 404-error.png
+│   ├── 404.css
+│   └── 404.php
+├── about.php
+├── base
+│   ├── README.md
+│   ├── admin
+│   │   ├── components
+│   │   │   ├── event
+│   │   │   │   ├── add.php
+│   │   │   │   ├── delete.php
+│   │   │   │   └── update.php
+│   │   │   ├── participant
+│   │   │   │   ├── add.php
+│   │   │   │   ├── delete.php
+│   │   │   │   └── update.php
+│   │   │   └── user
+│   │   │       ├── add.php
+│   │   │       ├── delete.php
+│   │   │       └── update.php
+│   │   ├── connect.php
+│   │   ├── events.php
+│   │   ├── home.css
+│   │   ├── home.php
+│   │   ├── icon.png
+│   │   ├── index.php
+│   │   ├── logout.php
+│   │   ├── participants.php
+│   │   ├── signup.php
+│   │   ├── signup2.php
+│   │   ├── templates
+│   │   │   ├── footer.php
+│   │   │   └── sidebar.php
+│   │   └── user.php
+│   ├── database
+│   │   └── enigma_db.sql
+│   └── output
+│       ├── screenshot-1.png
+│       ├── screenshot-2.png
+│       ├── screenshot-3.png
+│       └── screenshot-4.png
+├── connect.php
+├── contact.php
+├── courses.php
+├── css
+│   ├── bootstrap.min.css
+│   ├── style.css
+│   └── style2.css
+├── event
+│   ├── connect.php
+│   ├── delete_event.php
+│   ├── event.php
+│   ├── event1.php
+│   ├── fetch_event.php
+│   ├── from.php
+│   ├── single.php
+│   └── uploads
+│       ├── 2023-01-01 - 2023-12-21T202603.202.jpg
+│       ├── 2023-01-01 - 2023-12-21T202645.570.jpg
+│       ├── innov2.PNG
+│       └── profile.png
+├── events.php
+├── fetch_event.php
+├── image
+│   ├── AI.jfif
+│   ├── AI.jpg
+│   ├── Capture.PNG
+│   ├── LOGO.png
+│   ├── auditorium.jfif
+│   ├── background.jpg
+│   ├── banner_ggu.ico
+│   ├── banner_ggu.jpg
+│   ├── cm1.jfif
+│   ├── cm2.jfif
+│   ├── cm3.jfif
+│   ├── icon.png
+│   ├── next.jfif
+│   ├── opening.jfif
+│   ├── softskills1.jfif
+│   └── softskills2.jfif
+├── img
+│   ├── 0.jpeg
+│   ├── 2.PNG
+│   ├── 3.PNG
+│   ├── 4.PNG
+│   ├── 5.PNG
+│   ├── 6.PNG
+│   ├── 7.PNG
+│   ├── 8.PNG
+│   ├── Capture.PNG
+│   ├── Capture21.PNG
+│   ├── about.jpeg
+│   ├── about.jpg
+│   ├── banner-2.jpg
+│   ├── banner-2.png
+│   ├── banner-3.jpg
+│   ├── cap1.PNG
+│   ├── carousel-1.jpg
+│   ├── carousel-2.jpg
+│   ├── carousselle.jpg
+│   ├── cat-1.jpg
+│   ├── cat-2.jpg
+│   ├── cat-3.jpg
+│   ├── cat-4.jpg
+│   ├── cat.png
+│   ├── cat1.png
+│   ├── cat2.png
+│   ├── cat3.png
+│   ├── cat4.png
+│   ├── cat5.png
+│   ├── cat6.png
+│   ├── cat7.png
+│   ├── cat8.png
+│   ├── course-1.jpg
+│   ├── course-10.jpg
+│   ├── course-11.jpg
+│   ├── course-12.png
+│   ├── course-2.jpg
+│   ├── course-3.jpg
+│   ├── course-4.jpg
+│   ├── course-5.jpg
+│   ├── course-6.jpg
+│   ├── course-7.jpg
+│   ├── course-8.jpg
+│   ├── course-9.jpg
+│   ├── icon.png
+│   ├── icon000.png
+│   ├── icon1.png
+│   ├── icon2.png
+│   ├── icon3.png
+│   ├── icon4.png
+│   ├── innov.jpg
+│   ├── innov2.PNG
+│   ├── instructor-1.jpg
+│   ├── instructor-2.jpg
+│   ├── login.jpg
+│   ├── photo-1.jpg
+│   ├── profile.png
+│   ├── ready.jpg
+│   ├── signup.jpg
+│   ├── team-1.png
+│   ├── team-2.png
+│   ├── testimonial-1.jpg
+│   ├── testimonial-2.jpg
+│   ├── testimonial-3.jpg
+│   └── testimonial-4.jpg
+├── index.php
+├── instructor.php
+├── js
+│   └── main.js
+├── lib
+│   ├── animate
+│   │   ├── animate.css
+│   │   └── animate.min.css
+│   ├── easing
+│   │   ├── easing.js
+│   │   └── easing.min.js
+│   ├── owlcarousel
+│   │   ├── LICENSE
+│   │   ├── assets
+│   │   │   ├── ajax-loader.gif
+│   │   │   ├── owl.carousel.css
+│   │   │   ├── owl.carousel.min.css
+│   │   │   ├── owl.theme.default.css
+│   │   │   ├── owl.theme.default.min.css
+│   │   │   ├── owl.theme.green.css
+│   │   │   ├── owl.theme.green.min.css
+│   │   │   └── owl.video.play.png
+│   │   ├── owl.carousel.js
+│   │   └── owl.carousel.min.js
+│   ├── waypoints
+│   │   ├── links.php
+│   │   └── waypoints.min.js
+│   └── wow
+│       ├── wow.js
+│       └── wow.min.js
+├── login.php
+├── man
+│   ├── README.md
+│   ├── about-us.php
+│   ├── adminUploads
+│   │   ├── A12345678901718771111.png
+│   │   └── A98765432101728949020.jpeg
+│   ├── admin_panel
+│   │   ├── attendence.php
+│   │   ├── buses.php
+│   │   ├── css
+│   │   │   ├── bootstrap-grid.css
+│   │   │   ├── bootstrap-grid.css.map
+│   │   │   ├── bootstrap-grid.min.css
+│   │   │   ├── bootstrap-grid.min.css.map
+│   │   │   ├── bootstrap-grid.rtl.css
+│   │   │   ├── bootstrap-grid.rtl.css.map
+│   │   │   ├── bootstrap-grid.rtl.min.css
+│   │   │   ├── bootstrap-grid.rtl.min.css.map
+│   │   │   ├── bootstrap-reboot.css
+│   │   │   ├── bootstrap-reboot.css.map
+│   │   │   ├── bootstrap-reboot.min.css
+│   │   │   ├── bootstrap-reboot.min.css.map
+│   │   │   ├── bootstrap-reboot.rtl.css
+│   │   │   ├── bootstrap-reboot.rtl.css.map
+│   │   │   ├── bootstrap-reboot.rtl.min.css
+│   │   │   ├── bootstrap-reboot.rtl.min.css.map
+│   │   │   ├── bootstrap-utilities.css
+│   │   │   ├── bootstrap-utilities.css.map
+│   │   │   ├── bootstrap-utilities.min.css
+│   │   │   ├── bootstrap-utilities.min.css.map
+│   │   │   ├── bootstrap-utilities.rtl.css
+│   │   │   ├── bootstrap-utilities.rtl.css.map
+│   │   │   ├── bootstrap-utilities.rtl.min.css
+│   │   │   ├── bootstrap-utilities.rtl.min.css.map
+│   │   │   ├── bootstrap.css
+│   │   │   ├── bootstrap.css.map
+│   │   │   ├── bootstrap.min.css
+│   │   │   ├── bootstrap.min.css.map
+│   │   │   ├── bootstrap.rtl.css
+│   │   │   ├── bootstrap.rtl.css.map
+│   │   │   ├── bootstrap.rtl.min.css
+│   │   │   ├── bootstrap.rtl.min.css.map
+│   │   │   ├── date-picker.css
+│   │   │   └── date-picker.min.css
+│   │   ├── dashboard.php
+│   │   ├── download.php
+│   │   ├── event
+│   │   │   ├── connect.php
+│   │   │   ├── delete_event.php
+│   │   │   ├── event.php
+│   │   │   ├── event1.php
+│   │   │   ├── fetch_event.php
+│   │   │   ├── from.php
+│   │   │   ├── single.php
+│   │   │   └── uploads
+│   │   │       ├── 2023-01-01 - 2023-12-21T202603.202.jpg
+│   │   │       ├── 2023-01-01 - 2023-12-21T202645.570.jpg
+│   │   │       ├── carousel-2.jpg
+│   │   │       ├── photo-1.jpg
+│   │   │       ├── profile.png
+│   │   │       └── testimonial-2.jpg
+│   │   ├── events.php
+│   │   ├── js
+│   │   │   ├── bootstrap.bundle.js
+│   │   │   ├── bootstrap.bundle.js.map
+│   │   │   ├── bootstrap.bundle.min.js
+│   │   │   ├── bootstrap.bundle.min.js.map
+│   │   │   ├── bootstrap.esm.js
+│   │   │   ├── bootstrap.esm.js.map
+│   │   │   ├── bootstrap.esm.min.js
+│   │   │   ├── bootstrap.esm.min.js.map
+│   │   │   ├── bootstrap.js
+│   │   │   ├── bootstrap.js.map
+│   │   │   ├── bootstrap.min.js
+│   │   │   ├── bootstrap.min.js.map
+│   │   │   ├── date-picker.common.js
+│   │   │   ├── date-picker.esm.js
+│   │   │   ├── date-picker.js
+│   │   │   └── date-picker.min.js
+│   │   ├── marks.php
+│   │   ├── notes.php
+│   │   ├── noticeboard.php
+│   │   ├── partials
+│   │   │   ├── Accept-request.php
+│   │   │   ├── _footer.php
+│   │   │   ├── _header.php
+│   │   │   ├── _navbar.php
+│   │   │   ├── _sidebar.php
+│   │   │   ├── bus-requests.php
+│   │   │   ├── bus-shared
+│   │   │   │   └── bus-root-gui.php
+│   │   │   ├── config.php
+│   │   │   ├── load-bus.php
+│   │   │   ├── search-bus.php
+│   │   │   ├── select_classes.php
+│   │   │   ├── selelct_section.php
+│   │   │   ├── student-shared
+│   │   │   │   └── feedback-tab.php
+│   │   │   └── teacher-shared
+│   │   │       ├── teacher-salary-tab.php
+│   │   │       └── teachers-leave-tab.php
+│   │   ├── script.js
+│   │   ├── searchFunction.php
+│   │   ├── settings-style.css
+│   │   ├── settings.php
+│   │   ├── student.php
+│   │   ├── style.css
+│   │   ├── subjects.php
+│   │   ├── syllabus.php
+│   │   ├── teacher.php
+│   │   ├── timetable.php
+│   │   ├── upload.php
+│   │   ├── upload_process.php
+│   │   └── verifyRoleRedirect.php
+│   ├── assets
+│   │   ├── addReminder.php
+│   │   ├── addStudent.php
+│   │   ├── addSubject.php
+│   │   ├── addTeacher.php
+│   │   ├── changeLeaveStatus.php
+│   │   ├── changePassword.php
+│   │   ├── changeReminderStatus.php
+│   │   ├── changeSllyabus.php
+│   │   ├── config.php
+│   │   ├── createNotice.php
+│   │   ├── deleteBus.php
+│   │   ├── deleteBusStop.php
+│   │   ├── deleteFeedbackWithId.php
+│   │   ├── deleteLeave.php
+│   │   ├── deleteNote.php
+│   │   ├── deleteNotice.php
+│   │   ├── deleteReminder.php
+│   │   ├── deleteSubject.php
+│   │   ├── downloadMarks.php
+│   │   ├── editNotes.php
+│   │   ├── editNotice.php
+│   │   ├── editStudent.php
+│   │   ├── editSubject.php
+│   │   ├── editTeacher.php
+│   │   ├── fetchAllBusesForSelect.php
+│   │   ├── fetchAttendenceOnDate.php
+│   │   ├── fetchBusDetails.php
+│   │   ├── fetchExamsHeaders.php
+│   │   ├── fetchFullAttendence.php
+│   │   ├── fetchLeaveCardsData.php
+│   │   ├── fetchLeaveDetails.php
+│   │   ├── fetchNotes.php
+│   │   ├── fetchNoticeInfo.php
+│   │   ├── fetchNoticeText.php
+│   │   ├── fetchNotices.php
+│   │   ├── fetchProfileDetails.php
+│   │   ├── fetchReminders.php
+│   │   ├── fetchResultList.php
+│   │   ├── fetchStudentForAttendenceToAdmin.php
+│   │   ├── fetchStudentInfo.php
+│   │   ├── fetchStudents.php
+│   │   ├── fetchStudentsForAttendence.php
+│   │   ├── fetchSubjectInfo.php
+│   │   ├── fetchSubjectOptions.php
+│   │   ├── fetchSubjectiveResults.php
+│   │   ├── fetchSubjects.php
+│   │   ├── fetchSyllabus.php
+│   │   ├── fetchTeacherInfo.php
+│   │   ├── fetchTeachers.php
+│   │   ├── fetchTimeTable.php
+│   │   ├── getAllLeavesForAdmin.php
+│   │   ├── getBusStopDetails.php
+│   │   ├── getDashboardCardNums.php
+│   │   ├── getNoticeForDashboard.php
+│   │   ├── getPreviousLeavesForTeacher.php
+│   │   ├── getStudentDetailsAndFeedback.php
+│   │   ├── getStudentSelection.php
+│   │   ├── getStudentsForResult.php
+│   │   ├── js
+│   │   │   ├── attendence.js
+│   │   │   ├── attendenceShowToAdmin.js
+│   │   │   ├── bus.js
+│   │   │   ├── dashboard.js
+│   │   │   ├── logout.js
+│   │   │   ├── marks.js
+│   │   │   ├── notes.js
+│   │   │   ├── notice.js
+│   │   │   ├── settings.js
+│   │   │   ├── sllyabus.js
+│   │   │   ├── student.js
+│   │   │   ├── subjects.js
+│   │   │   ├── teacher-leave-on-admin.js
+│   │   │   ├── teacher-leave.js
+│   │   │   ├── teacher.js
+│   │   │   └── timetable.js
+│   │   ├── loadProfilePic.php
+│   │   ├── logout.php
+│   │   ├── noSessionRedirect.php
+│   │   ├── removeProfilePic.php
+│   │   ├── removeProfilePicTeacher.php
+│   │   ├── removeStudent.php
+│   │   ├── removeTeacher.php
+│   │   ├── saveAllBusStops.php
+│   │   ├── saveBus.php
+│   │   ├── sendFeedback.php
+│   │   ├── showBusRoot.php
+│   │   ├── showBuses.php
+│   │   ├── showNotesInfo.php
+│   │   ├── submitAttendence.php
+│   │   ├── submitLeave.php
+│   │   ├── themeSet.php
+│   │   ├── updateProfile.php
+│   │   ├── updateProfilePic.php
+│   │   ├── updateTimeTable.php
+│   │   ├── uploadExamTitle.php
+│   │   ├── uploadMarks.php
+│   │   ├── uploadNotes.php
+│   │   ├── uploadSllyabus.php
+│   │   └── user_theme.php
+│   ├── css
+│   │   ├── bootstrap-grid.css
+│   │   ├── bootstrap-grid.css.map
+│   │   ├── bootstrap-grid.min.css
+│   │   ├── bootstrap-grid.min.css.map
+│   │   ├── bootstrap-grid.rtl.css
+│   │   ├── bootstrap-grid.rtl.css.map
+│   │   ├── bootstrap-grid.rtl.min.css
+│   │   ├── bootstrap-grid.rtl.min.css.map
+│   │   ├── bootstrap-reboot.css
+│   │   ├── bootstrap-reboot.css.map
+│   │   ├── bootstrap-reboot.min.css
+│   │   ├── bootstrap-reboot.min.css.map
+│   │   ├── bootstrap-reboot.rtl.css
+│   │   ├── bootstrap-reboot.rtl.css.map
+│   │   ├── bootstrap-reboot.rtl.min.css
+│   │   ├── bootstrap-reboot.rtl.min.css.map
+│   │   ├── bootstrap-utilities.css
+│   │   ├── bootstrap-utilities.css.map
+│   │   ├── bootstrap-utilities.min.css
+│   │   ├── bootstrap-utilities.min.css.map
+│   │   ├── bootstrap-utilities.rtl.css
+│   │   ├── bootstrap-utilities.rtl.css.map
+│   │   ├── bootstrap-utilities.rtl.min.css
+│   │   ├── bootstrap-utilities.rtl.min.css.map
+│   │   ├── bootstrap.css
+│   │   ├── bootstrap.css.map
+│   │   ├── bootstrap.min.css
+│   │   ├── bootstrap.min.css.map
+│   │   ├── bootstrap.rtl.css
+│   │   ├── bootstrap.rtl.css.map
+│   │   ├── bootstrap.rtl.min.css
+│   │   └── bootstrap.rtl.min.css.map
+│   ├── database
+│   │   └── _sms.sql
+│   ├── errors
+│   │   ├── db_connect_error.php
+│   │   ├── error.html
+│   │   └── internal_server_error.html
+│   ├── forgotPassword.php
+│   ├── icon000.png
+│   ├── images
+│   │   ├── 3.png
+│   │   ├── attention.png
+│   │   ├── carousel1.jpg
+│   │   ├── carousel2.jpg
+│   │   ├── carousel3.jpg
+│   │   ├── club.jpg
+│   │   ├── company-logo.png
+│   │   ├── green.png
+│   │   ├── logooo.png
+│   │   ├── pros.png
+│   │   ├── red.png
+│   │   ├── sdf.png
+│   │   ├── shape.png
+│   │   ├── this.jpg
+│   │   ├── user.png
+│   │   └── yellow.png
+│   ├── index.js
+│   ├── index.php
+│   ├── js
+│   │   ├── bootstrap.bundle.js
+│   │   ├── bootstrap.bundle.js.map
+│   │   ├── bootstrap.bundle.min.js
+│   │   ├── bootstrap.bundle.min.js.map
+│   │   ├── bootstrap.esm.js
+│   │   ├── bootstrap.esm.js.map
+│   │   ├── bootstrap.esm.min.js
+│   │   ├── bootstrap.esm.min.js.map
+│   │   ├── bootstrap.js
+│   │   ├── bootstrap.js.map
+│   │   ├── bootstrap.min.js
+│   │   └── bootstrap.min.js.map
+│   ├── login-backend.php
+│   ├── login-form-style.css
+│   ├── login.php
+│   ├── momento-main
+│   │   ├── README.md
+│   │   ├── composer
+│   │   ├── composer.bat
+│   │   ├── composer.json
+│   │   ├── composer.lock
+│   │   ├── composer.phar
+│   │   ├── core
+│   │   │   ├── check_exists.php
+│   │   │   ├── config.php
+│   │   │   ├── db_functions.php
+│   │   │   ├── delete_post.php
+│   │   │   ├── follow_user.php
+│   │   │   ├── get_post_info.php
+│   │   │   ├── get_post_likes.php
+│   │   │   ├── get_user_id.php
+│   │   │   ├── get_users_list.php
+│   │   │   ├── handle_like.php
+│   │   │   ├── process_edit_profile.php
+│   │   │   ├── process_login.php
+│   │   │   ├── process_post_edit.php
+│   │   │   ├── process_post_submission.php
+│   │   │   ├── process_profile_setup.php
+│   │   │   ├── process_register_form.php
+│   │   │   ├── unfollow_user.php
+│   │   │   ├── utility_functions.php
+│   │   │   └── validate_credentials.php
+│   │   ├── public_html
+│   │   │   ├── backend_handler.php
+│   │   │   ├── chat
+│   │   │   │   ├── config.php
+│   │   │   │   ├── fetch_messages.php
+│   │   │   │   ├── index.php
+│   │   │   │   ├── scripts
+│   │   │   │   │   └── chat.js
+│   │   │   │   ├── send_message.php
+│   │   │   │   ├── style.css
+│   │   │   │   └── view_messages.php
+│   │   │   ├── css
+│   │   │   │   └── style.css
+│   │   │   ├── edit_profile.php
+│   │   │   ├── execute_core_file.php
+│   │   │   ├── images
+│   │   │   │   ├── favicon.ico
+│   │   │   │   ├── logo-icon.svg
+│   │   │   │   ├── picybuzz.jpeg
+│   │   │   │   └── picybuzz.webp
+│   │   │   ├── index.php
+│   │   │   ├── login.php
+│   │   │   ├── logout.php
+│   │   │   ├── partials
+│   │   │   │   ├── delete_post_modal.php
+│   │   │   │   ├── footer.php
+│   │   │   │   ├── header.php
+│   │   │   │   ├── post_functions.php
+│   │   │   │   ├── post_likes_modal.php
+│   │   │   │   ├── post_modal.php
+│   │   │   │   ├── rightbar.php
+│   │   │   │   ├── sidebar.php
+│   │   │   │   └── toast.php
+│   │   │   ├── post.php
+│   │   │   ├── post_display.php
+│   │   │   ├── profile_setup.php
+│   │   │   ├── register.php
+│   │   │   ├── scripts
+│   │   │   │   ├── follow-handler.js
+│   │   │   │   ├── handle-scroll-to.js
+│   │   │   │   ├── lazy-load.js
+│   │   │   │   ├── post-interactions-handler.js
+│   │   │   │   ├── post-likes-modal-handler.js
+│   │   │   │   ├── post-modal-handler.js
+│   │   │   │   ├── post-more-options-handler.js
+│   │   │   │   ├── request-utils.js
+│   │   │   │   ├── show-search-suggestions.js
+│   │   │   │   ├── utility-functions.js
+│   │   │   │   ├── validate-login.js
+│   │   │   │   ├── validate-post-form.js
+│   │   │   │   ├── validate-profile-setup.js
+│   │   │   │   └── validate-register.js
+│   │   │   └── user_profile.php
+│   │   ├── screenshots
+│   │   │   ├── create-post.png
+│   │   │   ├── home.png
+│   │   │   ├── mockups
+│   │   │   │   ├── create-post.png
+│   │   │   │   ├── home.png
+│   │   │   │   ├── profile.png
+│   │   │   │   └── settings.png
+│   │   │   ├── profile.png
+│   │   │   └── settings.png
+│   │   ├── sql
+│   │   │   ├── data_insertions.sql
+│   │   │   └── db_setup.sql
+│   │   └── vendor
+│   │       ├── autoload.php
+│   │       ├── cloudinary
+│   │       │   ├── cloudinary_php
+│   │       │   │   ├── CHANGELOG.md
+│   │       │   │   ├── CONTRIBUTING.md
+│   │       │   │   ├── DEVELOPER_GUIDELINE.md
+│   │       │   │   ├── LICENSE
+│   │       │   │   ├── README.md
+│   │       │   │   ├── RoboFile.php
+│   │       │   │   ├── composer.json
+│   │       │   │   ├── docs
+│   │       │   │   │   ├── CloudinaryFilter.php
+│   │       │   │   │   ├── Makefile
+│   │       │   │   │   ├── sami_config.php
+│   │       │   │   │   └── themes
+│   │       │   │   │       └── cloudinary
+│   │       │   │   │           ├── class.twig
+│   │       │   │   │           ├── css
+│   │       │   │   │           │   └── cloudinary.css
+│   │       │   │   │           ├── index.twig
+│   │       │   │   │           ├── layout
+│   │       │   │   │           │   ├── base.twig
+│   │       │   │   │           │   └── layout.twig
+│   │       │   │   │           ├── macros.twig
+│   │       │   │   │           ├── manifest.yml
+│   │       │   │   │           └── sami.js.twig
+│   │       │   │   ├── phpcs.xml
+│   │       │   │   ├── phpunit.xml
+│   │       │   │   ├── samples
+│   │       │   │   │   ├── SamplePage
+│   │       │   │   │   │   ├── Sample
+│   │       │   │   │   │   │   ├── Sample.php
+│   │       │   │   │   │   │   ├── Tabs
+│   │       │   │   │   │   │   │   ├── BaseTab.php
+│   │       │   │   │   │   │   │   ├── CodeTab.php
+│   │       │   │   │   │   │   │   ├── TagTab.php
+│   │       │   │   │   │   │   │   └── TransformationTab.php
+│   │       │   │   │   │   │   ├── TagSample.php
+│   │       │   │   │   │   │   └── TransformationSample.php
+│   │       │   │   │   │   ├── SamplePage.php
+│   │       │   │   │   │   └── SamplePageUtils.php
+│   │       │   │   │   ├── edit-me.php
+│   │       │   │   │   ├── styles.css
+│   │       │   │   │   ├── tag-samples.php
+│   │       │   │   │   └── transformation-samples.php
+│   │       │   │   ├── src
+│   │       │   │   │   ├── Api
+│   │       │   │   │   │   ├── Admin
+│   │       │   │   │   │   │   ├── AdminApi.php
+│   │       │   │   │   │   │   ├── AnalysisTrait.php
+│   │       │   │   │   │   │   ├── ApiEndPoint.php
+│   │       │   │   │   │   │   ├── AssetsTrait.php
+│   │       │   │   │   │   │   ├── FoldersTrait.php
+│   │       │   │   │   │   │   ├── MetadataFieldsTrait.php
+│   │       │   │   │   │   │   ├── MiscTrait.php
+│   │       │   │   │   │   │   ├── StreamingProfilesTrait.php
+│   │       │   │   │   │   │   ├── TransformationsTrait.php
+│   │       │   │   │   │   │   ├── UploadMappingsTrait.php
+│   │       │   │   │   │   │   └── UploadPresetsTrait.php
+│   │       │   │   │   │   ├── ApiClient.php
+│   │       │   │   │   │   ├── ApiResponse.php
+│   │       │   │   │   │   ├── BaseApiClient.php
+│   │       │   │   │   │   ├── Exception
+│   │       │   │   │   │   │   ├── AlreadyExists.php
+│   │       │   │   │   │   │   ├── ApiError.php
+│   │       │   │   │   │   │   ├── AuthorizationRequired.php
+│   │       │   │   │   │   │   ├── BadRequest.php
+│   │       │   │   │   │   │   ├── GeneralError.php
+│   │       │   │   │   │   │   ├── NotAllowed.php
+│   │       │   │   │   │   │   ├── NotFound.php
+│   │       │   │   │   │   │   └── RateLimited.php
+│   │       │   │   │   │   ├── Metadata
+│   │       │   │   │   │   │   ├── DateMetadataField.php
+│   │       │   │   │   │   │   ├── EnumMetadataField.php
+│   │       │   │   │   │   │   ├── IntMetadataField.php
+│   │       │   │   │   │   │   ├── Metadata.php
+│   │       │   │   │   │   │   ├── MetadataDataEntry.php
+│   │       │   │   │   │   │   ├── MetadataDataSource.php
+│   │       │   │   │   │   │   ├── MetadataField.php
+│   │       │   │   │   │   │   ├── MetadataFieldList.php
+│   │       │   │   │   │   │   ├── MetadataFieldType.php
+│   │       │   │   │   │   │   ├── SetMetadataField.php
+│   │       │   │   │   │   │   ├── StringMetadataField.php
+│   │       │   │   │   │   │   └── Validators
+│   │       │   │   │   │   │       ├── AndValidator.php
+│   │       │   │   │   │   │       ├── ComparisonRule.php
+│   │       │   │   │   │   │       ├── DateGreaterThan.php
+│   │       │   │   │   │   │       ├── DateLessThan.php
+│   │       │   │   │   │   │       ├── IntGreaterThan.php
+│   │       │   │   │   │   │       ├── IntLessThan.php
+│   │       │   │   │   │   │       ├── MetadataValidation.php
+│   │       │   │   │   │   │       └── StringLength.php
+│   │       │   │   │   │   ├── Provisioning
+│   │       │   │   │   │   │   ├── AccountApi.php
+│   │       │   │   │   │   │   ├── AccountApiClient.php
+│   │       │   │   │   │   │   ├── AccountEndPoint.php
+│   │       │   │   │   │   │   └── UserRole.php
+│   │       │   │   │   │   ├── Search
+│   │       │   │   │   │   │   ├── SearchApi.php
+│   │       │   │   │   │   │   ├── SearchFoldersApi.php
+│   │       │   │   │   │   │   ├── SearchQueryInterface.php
+│   │       │   │   │   │   │   └── SearchQueryTrait.php
+│   │       │   │   │   │   ├── Upload
+│   │       │   │   │   │   │   ├── ArchiveTrait.php
+│   │       │   │   │   │   │   ├── ContextCommand.php
+│   │       │   │   │   │   │   ├── ContextTrait.php
+│   │       │   │   │   │   │   ├── CreativeTrait.php
+│   │       │   │   │   │   │   ├── EditTrait.php
+│   │       │   │   │   │   │   ├── TagCommand.php
+│   │       │   │   │   │   │   ├── TagTrait.php
+│   │       │   │   │   │   │   ├── UploadApi.php
+│   │       │   │   │   │   │   ├── UploadEndPoint.php
+│   │       │   │   │   │   │   └── UploadTrait.php
+│   │       │   │   │   │   ├── UploadApiClient.php
+│   │       │   │   │   │   └── Utils
+│   │       │   │   │   │       ├── ApiUtils.php
+│   │       │   │   │   │       ├── HttpMethod.php
+│   │       │   │   │   │       └── HttpStatusCode.php
+│   │       │   │   │   ├── Asset
+│   │       │   │   │   │   ├── AccessControl
+│   │       │   │   │   │   │   ├── AccessControlRule.php
+│   │       │   │   │   │   │   └── AccessType.php
+│   │       │   │   │   │   ├── Analytics
+│   │       │   │   │   │   │   └── Analytics.php
+│   │       │   │   │   │   ├── AssetFinalizerTrait.php
+│   │       │   │   │   │   ├── AssetInterface.php
+│   │       │   │   │   │   ├── AssetQualifiers.php
+│   │       │   │   │   │   ├── AuthToken.php
+│   │       │   │   │   │   ├── BaseAsset.php
+│   │       │   │   │   │   ├── BaseMediaAsset.php
+│   │       │   │   │   │   ├── DeliveryTypeTrait.php
+│   │       │   │   │   │   ├── Descriptor
+│   │       │   │   │   │   │   ├── AssetDescriptor.php
+│   │       │   │   │   │   │   ├── AssetDescriptorTrait.php
+│   │       │   │   │   │   │   ├── AssetTransformation.php
+│   │       │   │   │   │   │   ├── AssetType.php
+│   │       │   │   │   │   │   └── DeliveryType.php
+│   │       │   │   │   │   ├── File.php
+│   │       │   │   │   │   ├── Image.php
+│   │       │   │   │   │   ├── Media.php
+│   │       │   │   │   │   ├── MediaAssetFinalizerTrait.php
+│   │       │   │   │   │   ├── Moderation
+│   │       │   │   │   │   │   ├── ModerationStatus.php
+│   │       │   │   │   │   │   └── ModerationType.php
+│   │       │   │   │   │   ├── SearchAsset.php
+│   │       │   │   │   │   ├── SearchAssetTrait.php
+│   │       │   │   │   │   └── Video.php
+│   │       │   │   │   ├── Cloudinary.php
+│   │       │   │   │   ├── Configuration
+│   │       │   │   │   │   ├── ApiConfig.php
+│   │       │   │   │   │   ├── AssetConfigTrait.php
+│   │       │   │   │   │   ├── AuthTokenConfig.php
+│   │       │   │   │   │   ├── BaseConfigSection.php
+│   │       │   │   │   │   ├── CloudConfig.php
+│   │       │   │   │   │   ├── CloudConfigTrait.php
+│   │       │   │   │   │   ├── ConfigUtils.php
+│   │       │   │   │   │   ├── ConfigurableInterface.php
+│   │       │   │   │   │   ├── Configuration.php
+│   │       │   │   │   │   ├── LoggingConfig.php
+│   │       │   │   │   │   ├── Provisioning
+│   │       │   │   │   │   │   ├── ProvisioningAccountConfig.php
+│   │       │   │   │   │   │   ├── ProvisioningConfigUtils.php
+│   │       │   │   │   │   │   └── ProvisioningConfiguration.php
+│   │       │   │   │   │   ├── ResponsiveBreakpointsConfig.php
+│   │       │   │   │   │   ├── TagConfig.php
+│   │       │   │   │   │   ├── TagConfigTrait.php
+│   │       │   │   │   │   ├── UrlConfig.php
+│   │       │   │   │   │   └── UrlConfigTrait.php
+│   │       │   │   │   ├── Exception
+│   │       │   │   │   │   ├── ConfigurationException.php
+│   │       │   │   │   │   └── Error.php
+│   │       │   │   │   ├── HttpClient
+│   │       │   │   │   │   └── HttpClient.php
+│   │       │   │   │   ├── Log
+│   │       │   │   │   │   ├── Logger.php
+│   │       │   │   │   │   ├── LoggerDecorator.php
+│   │       │   │   │   │   ├── LoggerDecoratorV1Trait.php
+│   │       │   │   │   │   ├── LoggerDecoratorV3Trait.php
+│   │       │   │   │   │   ├── LoggerTrait.php
+│   │       │   │   │   │   └── LoggersList.php
+│   │       │   │   │   ├── Tag
+│   │       │   │   │   │   ├── Attribute
+│   │       │   │   │   │   │   ├── AudioSourceType.php
+│   │       │   │   │   │   │   ├── Media.php
+│   │       │   │   │   │   │   ├── Sizes.php
+│   │       │   │   │   │   │   ├── SourceType.php
+│   │       │   │   │   │   │   ├── SrcSet.php
+│   │       │   │   │   │   │   └── VideoSourceType.php
+│   │       │   │   │   │   ├── BaseConfigurableApiTag.php
+│   │       │   │   │   │   ├── BaseImageTag.php
+│   │       │   │   │   │   ├── BaseTag.php
+│   │       │   │   │   │   ├── ClientHintsMetaTag.php
+│   │       │   │   │   │   ├── FormInputTag.php
+│   │       │   │   │   │   ├── FormTag.php
+│   │       │   │   │   │   ├── ImageTag.php
+│   │       │   │   │   │   ├── ImageTagDeliveryTypeTrait.php
+│   │       │   │   │   │   ├── JsConfigTag.php
+│   │       │   │   │   │   ├── PictureSourceTag.php
+│   │       │   │   │   │   ├── PictureTag.php
+│   │       │   │   │   │   ├── SpriteTag.php
+│   │       │   │   │   │   ├── Tag.php
+│   │       │   │   │   │   ├── TagBuilder.php
+│   │       │   │   │   │   ├── TagUtils.php
+│   │       │   │   │   │   ├── UploadTag.php
+│   │       │   │   │   │   ├── VideoSourceTag.php
+│   │       │   │   │   │   ├── VideoTag.php
+│   │       │   │   │   │   ├── VideoTagDeliveryTypeTrait.php
+│   │       │   │   │   │   └── VideoThumbnailTag.php
+│   │       │   │   │   └── Utils
+│   │       │   │   │       ├── FileUtils.php
+│   │       │   │   │       ├── SignatureVerifier.php
+│   │       │   │   │       └── Utils.php
+│   │       │   │   ├── tests
+│   │       │   │   │   ├── CloudinaryTestCase.php
+│   │       │   │   │   ├── Helpers
+│   │       │   │   │   │   ├── Addon.php
+│   │       │   │   │   │   ├── Feature.php
+│   │       │   │   │   │   ├── MockAccountApi.php
+│   │       │   │   │   │   ├── MockAccountApiClient.php
+│   │       │   │   │   │   ├── MockAdminApi.php
+│   │       │   │   │   │   ├── MockAnalytics.php
+│   │       │   │   │   │   ├── MockApiClient.php
+│   │       │   │   │   │   ├── MockApiClientTrait.php
+│   │       │   │   │   │   ├── MockApiTrait.php
+│   │       │   │   │   │   ├── MockSearchApi.php
+│   │       │   │   │   │   ├── MockSearchFoldersApi.php
+│   │       │   │   │   │   ├── MockUploadApi.php
+│   │       │   │   │   │   ├── MockUploadApiClient.php
+│   │       │   │   │   │   └── RequestAssertionsTrait.php
+│   │       │   │   │   ├── Integration
+│   │       │   │   │   │   ├── Admin
+│   │       │   │   │   │   │   ├── AdaptiveStreamingProfilesTest.php
+│   │       │   │   │   │   │   ├── AssetTest.php
+│   │       │   │   │   │   │   ├── Assets
+│   │       │   │   │   │   │   │   ├── AssetsMetadataTest.php
+│   │       │   │   │   │   │   │   ├── DeleteAssetsTest.php
+│   │       │   │   │   │   │   │   ├── ListAssetsTest.php
+│   │       │   │   │   │   │   │   └── RestoreAssetsTest.php
+│   │       │   │   │   │   │   ├── FoldersTest.php
+│   │       │   │   │   │   │   ├── MetadataFieldsTest.php
+│   │       │   │   │   │   │   ├── OAuthTest.php
+│   │       │   │   │   │   │   ├── PingTest.php
+│   │       │   │   │   │   │   ├── TagsTest.php
+│   │       │   │   │   │   │   ├── TransformationsTest.php
+│   │       │   │   │   │   │   ├── UploadMappingsTest.php
+│   │       │   │   │   │   │   ├── UploadPresetsTest.php
+│   │       │   │   │   │   │   └── UsageTest.php
+│   │       │   │   │   │   ├── IntegrationTestCase.php
+│   │       │   │   │   │   ├── Provisioning
+│   │       │   │   │   │   │   ├── ProvisioningAccountTest.php
+│   │       │   │   │   │   │   ├── ProvisioningIntegrationTestCase.php
+│   │       │   │   │   │   │   ├── ProvisioningSubAccountTest.php
+│   │       │   │   │   │   │   └── ProvisioningUserGroupTest.php
+│   │       │   │   │   │   ├── Search
+│   │       │   │   │   │   │   └── SearchApiTest.php
+│   │       │   │   │   │   └── Upload
+│   │       │   │   │   │       ├── ArchiveTest.php
+│   │       │   │   │   │       ├── ContextTest.php
+│   │       │   │   │   │       ├── CreativeTest.php
+│   │       │   │   │   │       ├── EditTest.php
+│   │       │   │   │   │       ├── TagTest.php
+│   │       │   │   │   │       └── UploadApiTest.php
+│   │       │   │   │   ├── Unit
+│   │       │   │   │   │   ├── Admin
+│   │       │   │   │   │   │   ├── AdminApiTest.php
+│   │       │   │   │   │   │   ├── AnalysisTest.php
+│   │       │   │   │   │   │   ├── AssetsTest.php
+│   │       │   │   │   │   │   ├── MetadataFieldsTest.php
+│   │       │   │   │   │   │   └── OAuthTest.php
+│   │       │   │   │   │   ├── ApiClientTest.php
+│   │       │   │   │   │   ├── Archive
+│   │       │   │   │   │   │   └── ArchiveTest.php
+│   │       │   │   │   │   ├── Asset
+│   │       │   │   │   │   │   ├── AnalyticsTest.php
+│   │       │   │   │   │   │   ├── AssetAuthTokenTest.php
+│   │       │   │   │   │   │   ├── AssetTestCase.php
+│   │       │   │   │   │   │   ├── AssetTransformationTest.php
+│   │       │   │   │   │   │   ├── AuthTokenTest.php
+│   │       │   │   │   │   │   ├── AuthTokenTestCase.php
+│   │       │   │   │   │   │   ├── DistributionTest.php
+│   │       │   │   │   │   │   ├── FileTest.php
+│   │       │   │   │   │   │   ├── ImageTest.php
+│   │       │   │   │   │   │   ├── MediaFromParamsTest.php
+│   │       │   │   │   │   │   ├── MediaTest.php
+│   │       │   │   │   │   │   ├── SearchAssetTest.php
+│   │       │   │   │   │   │   └── VideoTest.php
+│   │       │   │   │   │   ├── Cloudinary
+│   │       │   │   │   │   │   ├── CloudinaryAssetTest.php
+│   │       │   │   │   │   │   ├── CloudinaryTagTest.php
+│   │       │   │   │   │   │   └── CloudinaryTest.php
+│   │       │   │   │   │   ├── Configuration
+│   │       │   │   │   │   │   ├── CloudConfigTest.php
+│   │       │   │   │   │   │   ├── ConfigUtilsTest.php
+│   │       │   │   │   │   │   ├── ConfigurationTest.php
+│   │       │   │   │   │   │   ├── Provisioning
+│   │       │   │   │   │   │   │   └── ConfigurationAccountTest.php
+│   │       │   │   │   │   │   └── SensitiveKeysSerializationTest.php
+│   │       │   │   │   │   ├── HttpClientTest.php
+│   │       │   │   │   │   ├── Logger
+│   │       │   │   │   │   │   └── LoggerTest.php
+│   │       │   │   │   │   ├── Provisioning
+│   │       │   │   │   │   │   ├── AccessKeysTest.php
+│   │       │   │   │   │   │   └── ProvisioningUnitTestCase.php
+│   │       │   │   │   │   ├── Search
+│   │       │   │   │   │   │   └── SearchApiTest.php
+│   │       │   │   │   │   ├── Tag
+│   │       │   │   │   │   │   ├── ClientHintsMetaTagTest.php
+│   │       │   │   │   │   │   ├── FormInputTagTest.php
+│   │       │   │   │   │   │   ├── FormTagTest.php
+│   │       │   │   │   │   │   ├── ImageTagTest.php
+│   │       │   │   │   │   │   ├── ImageTagTestCase.php
+│   │       │   │   │   │   │   ├── JsConfigTagTest.php
+│   │       │   │   │   │   │   ├── Patterns
+│   │       │   │   │   │   │   │   └── FormTagPatterns.php
+│   │       │   │   │   │   │   ├── PictureSourceTagTest.php
+│   │       │   │   │   │   │   ├── PictureTagTest.php
+│   │       │   │   │   │   │   ├── Responsive
+│   │       │   │   │   │   │   │   ├── GetBreakpointsTest.php
+│   │       │   │   │   │   │   │   └── SrcSetAttributeTest.php
+│   │       │   │   │   │   │   ├── SpriteTagTest.php
+│   │       │   │   │   │   │   ├── TagFromParamsTest.php
+│   │       │   │   │   │   │   ├── TagTest.php
+│   │       │   │   │   │   │   ├── TagTestCase.php
+│   │       │   │   │   │   │   ├── TestTag.php
+│   │       │   │   │   │   │   ├── UploadTagTest.php
+│   │       │   │   │   │   │   ├── VideoTagTest.php
+│   │       │   │   │   │   │   └── VideoThumbnailTagTest.php
+│   │       │   │   │   │   ├── TestHelpers
+│   │       │   │   │   │   │   ├── TestClassA.php
+│   │       │   │   │   │   │   ├── TestClassB.php
+│   │       │   │   │   │   │   └── TestLogger.php
+│   │       │   │   │   │   ├── UnitTestCase.php
+│   │       │   │   │   │   ├── Upload
+│   │       │   │   │   │   │   ├── CreateSlideshowTest.php
+│   │       │   │   │   │   │   ├── OAuthTest.php
+│   │       │   │   │   │   │   └── UploadApiTest.php
+│   │       │   │   │   │   └── Utils
+│   │       │   │   │   │       ├── ApiUtilsTest.php
+│   │       │   │   │   │       ├── FileUtilsTest.php
+│   │       │   │   │   │       ├── SignatureVerifierTest.php
+│   │       │   │   │   │       └── UtilsTest.php
+│   │       │   │   │   └── assets
+│   │       │   │   │       ├── sample.docx
+│   │       │   │   │       ├── sample.gif
+│   │       │   │   │       ├── sample.ico
+│   │       │   │   │       ├── sample.mp4
+│   │       │   │   │       └── sample.png
+│   │       │   │   └── tools
+│   │       │   │       ├── allocate_test_cloud.sh
+│   │       │   │       ├── dev
+│   │       │   │       │   └── sanity
+│   │       │   │       │       ├── createTestFile.ts
+│   │       │   │       │       ├── index.ts
+│   │       │   │       │       ├── package.json
+│   │       │   │       │       ├── tsconfig.json
+│   │       │   │       │       └── txList
+│   │       │   │       ├── get_test_cloud.sh
+│   │       │   │       └── update_version.sh
+│   │       │   └── transformation-builder-sdk
+│   │       │       ├── CHANGELOG.md
+│   │       │       ├── CONTRIBUTING.md
+│   │       │       ├── DEVELOPER_GUIDELINE.md
+│   │       │       ├── LICENSE
+│   │       │       ├── README.md
+│   │       │       ├── RoboFile.php
+│   │       │       ├── composer.json
+│   │       │       ├── docs
+│   │       │       │   ├── CloudinaryFilter.php
+│   │       │       │   ├── Makefile
+│   │       │       │   ├── sami_config.php
+│   │       │       │   └── themes
+│   │       │       │       └── cloudinary
+│   │       │       │           ├── class.twig
+│   │       │       │           ├── css
+│   │       │       │           │   └── cloudinary.css
+│   │       │       │           ├── index.twig
+│   │       │       │           ├── layout
+│   │       │       │           │   ├── base.twig
+│   │       │       │           │   └── layout.twig
+│   │       │       │           ├── macros.twig
+│   │       │       │           ├── manifest.yml
+│   │       │       │           └── sami.js.twig
+│   │       │       ├── phpcs.xml
+│   │       │       ├── phpunit.xml
+│   │       │       ├── src
+│   │       │       │   ├── Transformation
+│   │       │       │   │   ├── Action.php
+│   │       │       │   │   ├── Adjustment
+│   │       │       │   │   │   ├── Addon
+│   │       │       │   │   │   │   └── ViesusCorrect.php
+│   │       │       │   │   │   ├── Adjust.php
+│   │       │       │   │   │   ├── AdjustmentInterface.php
+│   │       │       │   │   │   ├── CommonAdjustmentTrait.php
+│   │       │       │   │   │   ├── FillLight.php
+│   │       │       │   │   │   ├── ImageAdjustmentTrait.php
+│   │       │       │   │   │   ├── Improve.php
+│   │       │       │   │   │   ├── ImproveMode.php
+│   │       │       │   │   │   ├── Opacity.php
+│   │       │       │   │   │   ├── OpacityQualifierTrait.php
+│   │       │       │   │   │   ├── RecolorQualifier.php
+│   │       │       │   │   │   └── ReplaceColor.php
+│   │       │       │   │   ├── Animated
+│   │       │       │   │   │   ├── Animated.php
+│   │       │       │   │   │   ├── AnimatedEdit.php
+│   │       │       │   │   │   └── AnimatedEditTrait.php
+│   │       │       │   │   ├── Background
+│   │       │       │   │   │   ├── AutoBackground.php
+│   │       │       │   │   │   ├── AutoBackgroundMode.php
+│   │       │       │   │   │   ├── AutoBackgroundTrait.php
+│   │       │       │   │   │   ├── AutoGradientBackground.php
+│   │       │       │   │   │   ├── AutoGradientBackgroundTrait.php
+│   │       │       │   │   │   ├── Background.php
+│   │       │       │   │   │   ├── BackgroundColorTrait.php
+│   │       │       │   │   │   ├── BackgroundQualifierTrait.php
+│   │       │       │   │   │   ├── BackgroundTrait.php
+│   │       │       │   │   │   ├── BlurredBackground.php
+│   │       │       │   │   │   └── GenerativeFillBackground.php
+│   │       │       │   │   ├── BaseAction.php
+│   │       │       │   │   ├── BaseComponent.php
+│   │       │       │   │   ├── Border
+│   │       │       │   │   │   ├── Border.php
+│   │       │       │   │   │   ├── BorderQualifier.php
+│   │       │       │   │   │   ├── BorderQualifierTrait.php
+│   │       │       │   │   │   ├── BorderStyleTrait.php
+│   │       │       │   │   │   └── BorderValue.php
+│   │       │       │   │   ├── CommonTransformation.php
+│   │       │       │   │   ├── CommonTransformationInterface.php
+│   │       │       │   │   ├── CommonTransformationTrait.php
+│   │       │       │   │   ├── ComponentInterface.php
+│   │       │       │   │   ├── Condition
+│   │       │       │   │   │   ├── ConditionQualifierTrait.php
+│   │       │       │   │   │   ├── Conditional.php
+│   │       │       │   │   │   ├── EndIfCondition.php
+│   │       │       │   │   │   ├── IfCondition.php
+│   │       │       │   │   │   └── IfElse.php
+│   │       │       │   │   ├── CustomFunction
+│   │       │       │   │   │   ├── CustomFunction.php
+│   │       │       │   │   │   ├── CustomFunctionQualifierTrait.php
+│   │       │       │   │   │   ├── CustomFunctionTrait.php
+│   │       │       │   │   │   ├── CustomFunctionValue.php
+│   │       │       │   │   │   └── TransformationCustomFunctionTrait.php
+│   │       │       │   │   ├── Delivery
+│   │       │       │   │   │   ├── ColorSpace
+│   │       │       │   │   │   │   ├── ColorSpace.php
+│   │       │       │   │   │   │   └── ColorSpaceQualifierTrait.php
+│   │       │       │   │   │   ├── Delivery.php
+│   │       │       │   │   │   ├── DeliveryBuilderTrait.php
+│   │       │       │   │   │   ├── Dpr.php
+│   │       │       │   │   │   ├── Format
+│   │       │       │   │   │   │   ├── AnimatedFormat.php
+│   │       │       │   │   │   │   ├── AnimatedFormatTrait.php
+│   │       │       │   │   │   │   ├── AudioFormatInterface.php
+│   │       │       │   │   │   │   ├── AudioFormatTrait.php
+│   │       │       │   │   │   │   ├── Format.php
+│   │       │       │   │   │   │   ├── FormatInterface.php
+│   │       │       │   │   │   │   ├── FormatQualifier.php
+│   │       │       │   │   │   │   ├── FormatQualifierTrait.php
+│   │       │       │   │   │   │   ├── FormatTrait.php
+│   │       │       │   │   │   │   ├── ImageFormatInterface.php
+│   │       │       │   │   │   │   ├── ImageFormatTrait.php
+│   │       │       │   │   │   │   ├── VideoFormatInterface.php
+│   │       │       │   │   │   │   └── VideoFormatTrait.php
+│   │       │       │   │   │   ├── Quality
+│   │       │       │   │   │   │   ├── ChromaSubSampling.php
+│   │       │       │   │   │   │   ├── JpegMini.php
+│   │       │       │   │   │   │   ├── Quality.php
+│   │       │       │   │   │   │   ├── QualityBuilderTrait.php
+│   │       │       │   │   │   │   ├── QualityQualifier.php
+│   │       │       │   │   │   │   ├── QualityQualifierTrait.php
+│   │       │       │   │   │   │   └── QualityTrait.php
+│   │       │       │   │   │   └── TransformationDeliveryTrait.php
+│   │       │       │   │   ├── Effect
+│   │       │       │   │   │   ├── Addon
+│   │       │       │   │   │   │   ├── AddonEffectTrait.php
+│   │       │       │   │   │   │   └── Lightroom
+│   │       │       │   │   │   │       ├── LightroomEffect.php
+│   │       │       │   │   │   │       ├── LightroomEffectInterface.php
+│   │       │       │   │   │   │       ├── LightroomEffectQualifier.php
+│   │       │       │   │   │   │       ├── LightroomEffectTrait.php
+│   │       │       │   │   │   │       ├── WhiteBalance.php
+│   │       │       │   │   │   │       ├── Xmp.php
+│   │       │       │   │   │   │       └── XmpSourceValue.php
+│   │       │       │   │   │   ├── Appearance
+│   │       │       │   │   │   │   ├── AppearanceEffect.php
+│   │       │       │   │   │   │   ├── Deshake.php
+│   │       │       │   │   │   │   ├── ShakeStrength.php
+│   │       │       │   │   │   │   ├── ThemeEffect.php
+│   │       │       │   │   │   │   ├── ThemeEffectTrait.php
+│   │       │       │   │   │   │   ├── ThemeQualifier.php
+│   │       │       │   │   │   │   └── VideoAppearanceEffectTrait.php
+│   │       │       │   │   │   ├── Argument
+│   │       │       │   │   │   │   ├── EffectActionTypeTrait.php
+│   │       │       │   │   │   │   ├── EffectMode.php
+│   │       │       │   │   │   │   ├── EffectModeTrait.php
+│   │       │       │   │   │   │   ├── EffectName.php
+│   │       │       │   │   │   │   ├── EffectRange.php
+│   │       │       │   │   │   │   ├── EffectType.php
+│   │       │       │   │   │   │   └── EffectTypeTrait.php
+│   │       │       │   │   │   ├── BlendEffectAction.php
+│   │       │       │   │   │   ├── BlendEffectQualifier.php
+│   │       │       │   │   │   ├── Color
+│   │       │       │   │   │   │   ├── AssistColorBlind.php
+│   │       │       │   │   │   │   ├── ColorEffect.php
+│   │       │       │   │   │   │   ├── ColoredEffectAction.php
+│   │       │       │   │   │   │   ├── Colorize.php
+│   │       │       │   │   │   │   ├── ImageColorEffectTrait.php
+│   │       │       │   │   │   │   └── SimulateColorBlind.php
+│   │       │       │   │   │   ├── CommonEffectTrait.php
+│   │       │       │   │   │   ├── DurationEffectAction.php
+│   │       │       │   │   │   ├── DurationEffectQualifier.php
+│   │       │       │   │   │   ├── Effect.php
+│   │       │       │   │   │   ├── EffectAction.php
+│   │       │       │   │   │   ├── EffectActionTrait.php
+│   │       │       │   │   │   ├── EffectQualifier.php
+│   │       │       │   │   │   ├── EffectQualifierTrait.php
+│   │       │       │   │   │   ├── Generative
+│   │       │       │   │   │   │   ├── DetectMultipleTrait.php
+│   │       │       │   │   │   │   ├── GenerativeEffect.php
+│   │       │       │   │   │   │   ├── GenerativeEffectAction.php
+│   │       │       │   │   │   │   ├── GenerativeEffectTrait.php
+│   │       │       │   │   │   │   ├── GenerativeRecolor.php
+│   │       │       │   │   │   │   ├── GenerativeRemove.php
+│   │       │       │   │   │   │   ├── GenerativeReplace.php
+│   │       │       │   │   │   │   └── PromptTrait.php
+│   │       │       │   │   │   ├── ImageEffect.php
+│   │       │       │   │   │   ├── ImageEffectTrait.php
+│   │       │       │   │   │   ├── LevelEffectAction.php
+│   │       │       │   │   │   ├── LevelEffectQualifier.php
+│   │       │       │   │   │   ├── LimitedEffectQualifier.php
+│   │       │       │   │   │   ├── ListEffectQualifier.php
+│   │       │       │   │   │   ├── Misc
+│   │       │       │   │   │   │   ├── ArtisticFilter.php
+│   │       │       │   │   │   │   ├── Cartoonify.php
+│   │       │       │   │   │   │   ├── DropShadow.php
+│   │       │       │   │   │   │   ├── DropShadowQualifier.php
+│   │       │       │   │   │   │   ├── MiscEffect.php
+│   │       │       │   │   │   │   ├── MiscEffectTrait.php
+│   │       │       │   │   │   │   ├── Outline.php
+│   │       │       │   │   │   │   ├── OutlineMode.php
+│   │       │       │   │   │   │   ├── OutlineQualifier.php
+│   │       │       │   │   │   │   ├── Shadow.php
+│   │       │       │   │   │   │   ├── StyleTransfer
+│   │       │       │   │   │   │   │   ├── StyleTransfer.php
+│   │       │       │   │   │   │   │   └── StyleTransferQualifier.php
+│   │       │       │   │   │   │   ├── Vectorize.php
+│   │       │       │   │   │   │   ├── VectorizeTrait.php
+│   │       │       │   │   │   │   └── VectorizeValue.php
+│   │       │       │   │   │   ├── Pixel
+│   │       │       │   │   │   │   ├── BackgroundRemoval.php
+│   │       │       │   │   │   │   ├── Blur.php
+│   │       │       │   │   │   │   ├── CutOut.php
+│   │       │       │   │   │   │   ├── Dither.php
+│   │       │       │   │   │   │   ├── GradientFade.php
+│   │       │       │   │   │   │   ├── GradientFadeQualifier.php
+│   │       │       │   │   │   │   ├── ImagePixelEffectTrait.php
+│   │       │       │   │   │   │   ├── MakeTransparent.php
+│   │       │       │   │   │   │   ├── PixelEffect.php
+│   │       │       │   │   │   │   ├── PixelEffectTrait.php
+│   │       │       │   │   │   │   ├── Pixelate.php
+│   │       │       │   │   │   │   ├── RegionEffectAction.php
+│   │       │       │   │   │   │   ├── RegionEffectTrait.php
+│   │       │       │   │   │   │   └── RemoveBackground.php
+│   │       │       │   │   │   ├── Playback
+│   │       │       │   │   │   │   ├── Accelerate.php
+│   │       │       │   │   │   │   ├── Loop.php
+│   │       │       │   │   │   │   ├── PlaybackEffect.php
+│   │       │       │   │   │   │   ├── PlaybackEffectTrait.php
+│   │       │       │   │   │   │   ├── Preview.php
+│   │       │       │   │   │   │   └── Volume.php
+│   │       │       │   │   │   ├── SquareSizeEffectAction.php
+│   │       │       │   │   │   ├── SquareSizeEffectQualifier.php
+│   │       │       │   │   │   ├── StrengthEffectAction.php
+│   │       │       │   │   │   ├── StrengthEffectQualifier.php
+│   │       │       │   │   │   ├── ThresholdEffectAction.php
+│   │       │       │   │   │   ├── ThresholdEffectQualifier.php
+│   │       │       │   │   │   ├── ToleranceEffectAction.php
+│   │       │       │   │   │   ├── ToleranceEffectQualifier.php
+│   │       │       │   │   │   ├── ValueEffectQualifier.php
+│   │       │       │   │   │   ├── VideoEffect.php
+│   │       │       │   │   │   └── VideoEffectTrait.php
+│   │       │       │   │   ├── Expression
+│   │       │       │   │   │   ├── BaseExpression.php
+│   │       │       │   │   │   ├── BaseExpressionComponent.php
+│   │       │       │   │   │   ├── Expression.php
+│   │       │       │   │   │   ├── ExpressionComponent.php
+│   │       │       │   │   │   ├── ExpressionOperator.php
+│   │       │       │   │   │   ├── ExpressionTrait.php
+│   │       │       │   │   │   ├── ExpressionUtils.php
+│   │       │       │   │   │   ├── Operand
+│   │       │       │   │   │   │   ├── Value
+│   │       │       │   │   │   │   │   ├── UVal.php
+│   │       │       │   │   │   │   │   └── ValueBuilderTrait.php
+│   │       │       │   │   │   │   └── Variable
+│   │       │       │   │   │   │       ├── Predefined
+│   │       │       │   │   │   │       │   ├── PVar.php
+│   │       │       │   │   │   │       │   ├── PredefinedVariableBuilderTrait.php
+│   │       │       │   │   │   │       │   └── PredefinedVariableTrait.php
+│   │       │       │   │   │   │       └── User
+│   │       │       │   │   │   │           ├── UVar.php
+│   │       │       │   │   │   │           └── UserVariableBuilderTrait.php
+│   │       │       │   │   │   └── Operator
+│   │       │       │   │   │       ├── ArithmeticOperator.php
+│   │       │       │   │   │       ├── ArithmeticOperatorBuilderTrait.php
+│   │       │       │   │   │       ├── BaseOperator.php
+│   │       │       │   │   │       ├── LogicalOperator.php
+│   │       │       │   │   │       ├── LogicalOperatorBuilderTrait.php
+│   │       │       │   │   │       ├── Operator.php
+│   │       │       │   │   │       ├── RelationalOperator.php
+│   │       │       │   │   │       ├── RelationalOperatorBuilderTrait.php
+│   │       │       │   │   │       ├── StringRelationalOperator.php
+│   │       │       │   │   │       └── StringRelationalOperatorBuilderTrait.php
+│   │       │       │   │   ├── Flag
+│   │       │       │   │   │   ├── CommonFlag.php
+│   │       │       │   │   │   ├── CommonFlagInterface.php
+│   │       │       │   │   │   ├── CommonFlagTrait.php
+│   │       │       │   │   │   ├── CommonTransformationFlagTrait.php
+│   │       │       │   │   │   ├── Flag.php
+│   │       │       │   │   │   ├── FlagQualifier.php
+│   │       │       │   │   │   ├── FlagQualifierTrait.php
+│   │       │       │   │   │   ├── ImageFlag.php
+│   │       │       │   │   │   ├── ImageFlagInterface.php
+│   │       │       │   │   │   ├── ImageFlagTrait.php
+│   │       │       │   │   │   ├── ImageTransformationFlagTrait.php
+│   │       │       │   │   │   ├── LayerFlag.php
+│   │       │       │   │   │   ├── LayerFlagInterface.php
+│   │       │       │   │   │   ├── LayerFlagTrait.php
+│   │       │       │   │   │   ├── Progressive.php
+│   │       │       │   │   │   ├── VideoFlag.php
+│   │       │       │   │   │   ├── VideoFlagInterface.php
+│   │       │       │   │   │   ├── VideoFlagTrait.php
+│   │       │       │   │   │   └── VideoTransformationFlagTrait.php
+│   │       │       │   │   ├── Image
+│   │       │       │   │   │   ├── ImageSpecificTransformationTrait.php
+│   │       │       │   │   │   ├── ImageTransformation.php
+│   │       │       │   │   │   ├── ImageTransformationInterface.php
+│   │       │       │   │   │   ├── ImageTransformationTrait.php
+│   │       │       │   │   │   ├── LayeredImageTransformationTrait.php
+│   │       │       │   │   │   └── Qualifier
+│   │       │       │   │   │       ├── DefaultImage.php
+│   │       │       │   │   │       ├── Delay.php
+│   │       │       │   │   │       ├── Density.php
+│   │       │       │   │   │       ├── ImageQualifierTrait.php
+│   │       │       │   │   │       ├── ImageQualifierTransformationTrait.php
+│   │       │       │   │   │       └── Prefix.php
+│   │       │       │   │   ├── Layer
+│   │       │       │   │   │   ├── AssetBasedSource.php
+│   │       │       │   │   │   ├── AudioOverlay.php
+│   │       │       │   │   │   ├── AudioSource.php
+│   │       │       │   │   │   ├── AudioSourceQualifier.php
+│   │       │       │   │   │   ├── AudioSourceTrait.php
+│   │       │       │   │   │   ├── BasePositionalSourceContainer.php
+│   │       │       │   │   │   ├── BaseSource.php
+│   │       │       │   │   │   ├── BaseSourceContainer.php
+│   │       │       │   │   │   ├── BaseSourceQualifier.php
+│   │       │       │   │   │   ├── BlendMode.php
+│   │       │       │   │   │   ├── FetchImageSource.php
+│   │       │       │   │   │   ├── FetchSourceQualifier.php
+│   │       │       │   │   │   ├── FetchVideoSource.php
+│   │       │       │   │   │   ├── ImageOverlay.php
+│   │       │       │   │   │   ├── ImageSource.php
+│   │       │       │   │   │   ├── ImageSourceQualifier.php
+│   │       │       │   │   │   ├── ImageSourceTrait.php
+│   │       │       │   │   │   ├── LayerQualifierFactory.php
+│   │       │       │   │   │   ├── LayerQualifierTrait.php
+│   │       │       │   │   │   ├── LayerSourceTrait.php
+│   │       │       │   │   │   ├── LayerStackPosition.php
+│   │       │       │   │   │   ├── LutLayer.php
+│   │       │       │   │   │   ├── LutSourceQualifier.php
+│   │       │       │   │   │   ├── MediaOverlay.php
+│   │       │       │   │   │   ├── Overlay.php
+│   │       │       │   │   │   ├── RemoteSourceValue.php
+│   │       │       │   │   │   ├── Source.php
+│   │       │       │   │   │   ├── SourceValue.php
+│   │       │       │   │   │   ├── SubtitlesSource.php
+│   │       │       │   │   │   ├── SubtitlesSourceQualifier.php
+│   │       │       │   │   │   ├── TextSource.php
+│   │       │       │   │   │   ├── TextSourceQualifier.php
+│   │       │       │   │   │   ├── Transition.php
+│   │       │       │   │   │   ├── Underlay.php
+│   │       │       │   │   │   ├── VideoOverlay.php
+│   │       │       │   │   │   ├── VideoSource.php
+│   │       │       │   │   │   ├── VideoSourceQualifier.php
+│   │       │       │   │   │   └── VideoSourceTrait.php
+│   │       │       │   │   ├── Named
+│   │       │       │   │   │   ├── NamedTransformation.php
+│   │       │       │   │   │   └── NamedTransformationQualifierTrait.php
+│   │       │       │   │   ├── Page
+│   │       │       │   │   │   ├── BasePageAction.php
+│   │       │       │   │   │   ├── ClippingPath.php
+│   │       │       │   │   │   ├── Extract.php
+│   │       │       │   │   │   ├── Frame.php
+│   │       │       │   │   │   ├── LayerName.php
+│   │       │       │   │   │   ├── Page.php
+│   │       │       │   │   │   ├── PageAllTrait.php
+│   │       │       │   │   │   ├── PageIndexTrait.php
+│   │       │       │   │   │   ├── PageLayerNameTrait.php
+│   │       │       │   │   │   ├── PageLayerNamesTrait.php
+│   │       │       │   │   │   ├── PageNameTrait.php
+│   │       │       │   │   │   ├── PageNamesTrait.php
+│   │       │       │   │   │   ├── PageNumberTrait.php
+│   │       │       │   │   │   ├── PageQualifier.php
+│   │       │       │   │   │   ├── PageQualifierTrait.php
+│   │       │       │   │   │   ├── PageRangeTrait.php
+│   │       │       │   │   │   ├── PageValue.php
+│   │       │       │   │   │   ├── PsdLayer.php
+│   │       │       │   │   │   ├── PsdTools.php
+│   │       │       │   │   │   ├── SmartObject.php
+│   │       │       │   │   │   ├── SmartObjectName.php
+│   │       │       │   │   │   └── SmartObjectQualifier.php
+│   │       │       │   │   ├── Positioning
+│   │       │       │   │   │   ├── AbsolutePosition.php
+│   │       │       │   │   │   ├── AbsolutePositionTrait.php
+│   │       │       │   │   │   ├── BasePosition.php
+│   │       │       │   │   │   ├── CompassGravityTrait.php
+│   │       │       │   │   │   ├── CompassPosition.php
+│   │       │       │   │   │   ├── CompassPositionTrait.php
+│   │       │       │   │   │   ├── FocalGravityTrait.php
+│   │       │       │   │   │   ├── FocalPosition.php
+│   │       │       │   │   │   ├── Gravity
+│   │       │       │   │   │   │   ├── AutoGravity.php
+│   │       │       │   │   │   │   ├── AutoGravityBuilderTrait.php
+│   │       │       │   │   │   │   ├── AutoGravityObject.php
+│   │       │       │   │   │   │   ├── Compass.php
+│   │       │       │   │   │   │   ├── CompassGravity.php
+│   │       │       │   │   │   │   ├── CompassGravityBuilderTrait.php
+│   │       │       │   │   │   │   ├── FocalGravity.php
+│   │       │       │   │   │   │   ├── FocalGravityBuilderTrait.php
+│   │       │       │   │   │   │   ├── FocalGravityInterface.php
+│   │       │       │   │   │   │   ├── Gravity.php
+│   │       │       │   │   │   │   ├── GravityQualifier.php
+│   │       │       │   │   │   │   ├── GravityQualifierTrait.php
+│   │       │       │   │   │   │   ├── LiquidRescaling.php
+│   │       │       │   │   │   │   └── ObjectGravity
+│   │       │       │   │   │   │       ├── AccessoryObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── AccessoryObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── AnimalObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── AnimalObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── ApplianceObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── ApplianceObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── AutoFocus.php
+│   │       │       │   │   │   │       ├── ElectronicObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── ElectronicObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── FocusOn.php
+│   │       │       │   │   │   │       ├── FoodObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── FoodObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── FurnitureObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── FurnitureObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── IndoorObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── IndoorObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── KitchenObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── KitchenObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── ObjectGravity.php
+│   │       │       │   │   │   │       ├── ObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── ObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── ObjectGravityPriorityBuilderTrait.php
+│   │       │       │   │   │   │       ├── ObjectGravityPriorityInterface.php
+│   │       │       │   │   │   │       ├── ObjectGravityTrait.php
+│   │       │       │   │   │   │       ├── OutdoorObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── OutdoorObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── PersonObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       ├── PersonObjectGravityInterface.php
+│   │       │       │   │   │   │       ├── VehicleObjectGravityBuilderTrait.php
+│   │       │       │   │   │   │       └── VehicleObjectGravityInterface.php
+│   │       │       │   │   │   ├── GravityTrait.php
+│   │       │       │   │   │   ├── Offset.php
+│   │       │       │   │   │   ├── OffsetTrait.php
+│   │       │       │   │   │   ├── PixelEffectRegionTrait.php
+│   │       │       │   │   │   ├── Point.php
+│   │       │       │   │   │   ├── PointTrait.php
+│   │       │       │   │   │   ├── Position.php
+│   │       │       │   │   │   ├── PositionFlagTrait.php
+│   │       │       │   │   │   ├── PositioningQualifierTrait.php
+│   │       │       │   │   │   ├── Region.php
+│   │       │       │   │   │   ├── RegionTrait.php
+│   │       │       │   │   │   ├── X.php
+│   │       │       │   │   │   └── Y.php
+│   │       │       │   │   ├── Qualifier
+│   │       │       │   │   │   ├── BaseExpressionQualifier.php
+│   │       │       │   │   │   ├── BaseQualifier.php
+│   │       │       │   │   │   ├── Color
+│   │       │       │   │   │   │   ├── ColorQualifier.php
+│   │       │       │   │   │   │   ├── ColorQualifierTrait.php
+│   │       │       │   │   │   │   ├── ColorToReplaceTrait.php
+│   │       │       │   │   │   │   ├── ColorTrait.php
+│   │       │       │   │   │   │   └── TextColorTrait.php
+│   │       │       │   │   │   ├── Dimensions
+│   │       │       │   │   │   │   ├── AspectRatio.php
+│   │       │       │   │   │   │   ├── Dimensions.php
+│   │       │       │   │   │   │   ├── DimensionsQualifierTrait.php
+│   │       │       │   │   │   │   ├── DimensionsTrait.php
+│   │       │       │   │   │   │   ├── Height.php
+│   │       │       │   │   │   │   ├── TextFit.php
+│   │       │       │   │   │   │   ├── TextFitTrait.php
+│   │       │       │   │   │   │   └── Width.php
+│   │       │       │   │   │   ├── GenericQualifier.php
+│   │       │       │   │   │   ├── Misc
+│   │       │       │   │   │   │   └── BreakpointsJson.php
+│   │       │       │   │   │   ├── Qualifier.php
+│   │       │       │   │   │   ├── QualifierValue
+│   │       │       │   │   │   │   ├── BaseArgument.php
+│   │       │       │   │   │   │   ├── BaseNamedArgument.php
+│   │       │       │   │   │   │   ├── Canvas
+│   │       │       │   │   │   │   │   ├── PointValue.php
+│   │       │       │   │   │   │   │   └── RectangleRegion.php
+│   │       │       │   │   │   │   ├── Color
+│   │       │       │   │   │   │   │   ├── Color.php
+│   │       │       │   │   │   │   │   ├── ColorTrait.php
+│   │       │       │   │   │   │   │   ├── ColorValue.php
+│   │       │       │   │   │   │   │   ├── ColorValueTrait.php
+│   │       │       │   │   │   │   │   ├── Gradient.php
+│   │       │       │   │   │   │   │   ├── GradientDirection.php
+│   │       │       │   │   │   │   │   └── Palette.php
+│   │       │       │   │   │   │   ├── Effect
+│   │       │       │   │   │   │   │   ├── ForegroundObject.php
+│   │       │       │   │   │   │   │   └── ForegroundObjectTrait.php
+│   │       │       │   │   │   │   ├── ExpressionQualifierMultiValue.php
+│   │       │       │   │   │   │   ├── FullListExpressionQualifierMultiValue.php
+│   │       │       │   │   │   │   ├── FullListQualifierMultiValue.php
+│   │       │       │   │   │   │   ├── GenericArgument.php
+│   │       │       │   │   │   │   ├── GenericNamedArgument.php
+│   │       │       │   │   │   │   ├── LimitedGenericNamedArgument.php
+│   │       │       │   │   │   │   ├── ListExpressionQualifierMultiValue.php
+│   │       │       │   │   │   │   ├── ListQualifierMultiValue.php
+│   │       │       │   │   │   │   ├── MatrixValue.php
+│   │       │       │   │   │   │   ├── Misc
+│   │       │       │   │   │   │   │   ├── IndexedArgument.php
+│   │       │       │   │   │   │   │   ├── PositiveFloatValue.php
+│   │       │       │   │   │   │   │   └── RangeArgument.php
+│   │       │       │   │   │   │   ├── QualifierMultiValue.php
+│   │       │       │   │   │   │   └── Text
+│   │       │       │   │   │   │       ├── FontAntialias.php
+│   │       │       │   │   │   │       ├── FontFamily.php
+│   │       │       │   │   │   │       ├── FontHinting.php
+│   │       │       │   │   │   │       ├── FontStyle.php
+│   │       │       │   │   │   │       ├── FontWeight.php
+│   │       │       │   │   │   │       ├── Stroke.php
+│   │       │       │   │   │   │       ├── Text.php
+│   │       │       │   │   │   │       ├── TextAlignment.php
+│   │       │       │   │   │   │       ├── TextDecoration.php
+│   │       │       │   │   │   │       ├── TextStyle.php
+│   │       │       │   │   │   │       ├── TextStyleTrait.php
+│   │       │       │   │   │   │       └── TextTrait.php
+│   │       │       │   │   │   ├── QualifiersAction.php
+│   │       │       │   │   │   └── Timeline
+│   │       │       │   │   │       ├── BaseOffsetQualifier.php
+│   │       │       │   │   │       ├── Duration.php
+│   │       │       │   │   │       ├── EndOffset.php
+│   │       │       │   │   │       ├── StartOffset.php
+│   │       │       │   │   │       ├── Timeline.php
+│   │       │       │   │   │       ├── TimelineQualifierTrait.php
+│   │       │       │   │   │       └── VideoOffset.php
+│   │       │       │   │   ├── Resize
+│   │       │       │   │   │   ├── Addon
+│   │       │       │   │   │   │   ├── Imagga.php
+│   │       │       │   │   │   │   └── ImaggaTrait.php
+│   │       │       │   │   │   ├── BaseResizeAction.php
+│   │       │       │   │   │   ├── Crop
+│   │       │       │   │   │   │   ├── Crop.php
+│   │       │       │   │   │   │   └── CropTrait.php
+│   │       │       │   │   │   ├── Fill
+│   │       │       │   │   │   │   ├── Fill.php
+│   │       │       │   │   │   │   ├── FillPad.php
+│   │       │       │   │   │   │   ├── FillPadTrait.php
+│   │       │       │   │   │   │   └── FillTrait.php
+│   │       │       │   │   │   ├── Generic
+│   │       │       │   │   │   │   ├── GenericResize.php
+│   │       │       │   │   │   │   └── GenericResizeTrait.php
+│   │       │       │   │   │   ├── Pad
+│   │       │       │   │   │   │   ├── Pad.php
+│   │       │       │   │   │   │   └── PadTrait.php
+│   │       │       │   │   │   ├── Parameter
+│   │       │       │   │   │   │   ├── CropMode.php
+│   │       │       │   │   │   │   ├── CropModeTrait.php
+│   │       │       │   │   │   │   ├── ResizeMode.php
+│   │       │       │   │   │   │   ├── ResizeModeTrait.php
+│   │       │       │   │   │   │   ├── ResizeQualifierTrait.php
+│   │       │       │   │   │   │   ├── Zoom.php
+│   │       │       │   │   │   │   └── ZoomTrait.php
+│   │       │       │   │   │   ├── Resize.php
+│   │       │       │   │   │   ├── ResizeFactory.php
+│   │       │       │   │   │   ├── ResizeTrait.php
+│   │       │       │   │   │   ├── Scale
+│   │       │       │   │   │   │   ├── Scale.php
+│   │       │       │   │   │   │   └── ScaleTrait.php
+│   │       │       │   │   │   └── TransformationResizeTrait.php
+│   │       │       │   │   ├── Rotation
+│   │       │       │   │   │   ├── Angle.php
+│   │       │       │   │   │   ├── AngleQualifierTrait.php
+│   │       │       │   │   │   ├── AngleTrait.php
+│   │       │       │   │   │   ├── Degree.php
+│   │       │       │   │   │   ├── Rotate.php
+│   │       │       │   │   │   ├── RotationDegreeInterface.php
+│   │       │       │   │   │   ├── RotationMode.php
+│   │       │       │   │   │   ├── RotationModeInterface.php
+│   │       │       │   │   │   └── RotationModeTrait.php
+│   │       │       │   │   ├── Shape
+│   │       │       │   │   │   ├── CornerRadius.php
+│   │       │       │   │   │   ├── CornerRadiusQualifierTrait.php
+│   │       │       │   │   │   ├── CornerRadiusTrait.php
+│   │       │       │   │   │   ├── Corners.php
+│   │       │       │   │   │   ├── CornersTrait.php
+│   │       │       │   │   │   ├── CutByImage.php
+│   │       │       │   │   │   ├── Distort.php
+│   │       │       │   │   │   ├── Reshape.php
+│   │       │       │   │   │   ├── ReshapeQualifier.php
+│   │       │       │   │   │   ├── ReshapeTrait.php
+│   │       │       │   │   │   ├── RoundCorners.php
+│   │       │       │   │   │   ├── Shear.php
+│   │       │       │   │   │   └── TrimEffect.php
+│   │       │       │   │   ├── SourceBasedEffectAction.php
+│   │       │       │   │   ├── Transformation.php
+│   │       │       │   │   ├── TransformationTrait.php
+│   │       │       │   │   ├── Variable
+│   │       │       │   │   │   ├── Variable.php
+│   │       │       │   │   │   └── VariableValue.php
+│   │       │       │   │   └── Video
+│   │       │       │   │       ├── Argument
+│   │       │       │   │       │   └── Range
+│   │       │       │   │       │       ├── MinMaxRange.php
+│   │       │       │   │       │       ├── PreviewDuration.php
+│   │       │       │   │       │       └── Range.php
+│   │       │       │   │       ├── Edit
+│   │       │       │   │       │   ├── Concatenate.php
+│   │       │       │   │       │   ├── VideoEdit.php
+│   │       │       │   │       │   └── VideoEditBuilderTrait.php
+│   │       │       │   │       ├── Transcode
+│   │       │       │   │       │   ├── Audio
+│   │       │       │   │       │   │   ├── AudioCodec.php
+│   │       │       │   │       │   │   ├── AudioFrequency.php
+│   │       │       │   │       │   │   └── AudioQualifierTrait.php
+│   │       │       │   │       │   ├── BitRate.php
+│   │       │       │   │       │   ├── Codec
+│   │       │       │   │       │   │   ├── VideoCodec.php
+│   │       │       │   │       │   │   ├── VideoCodecLevel.php
+│   │       │       │   │       │   │   ├── VideoCodecProfile.php
+│   │       │       │   │       │   │   └── VideoCodecTrait.php
+│   │       │       │   │       │   ├── Fps.php
+│   │       │       │   │       │   ├── KeyframeInterval.php
+│   │       │       │   │       │   ├── StreamingProfile.php
+│   │       │       │   │       │   ├── ToAnimated
+│   │       │       │   │       │   │   ├── ToAnimatedAction.php
+│   │       │       │   │       │   │   ├── ToAnimatedActionTrait.php
+│   │       │       │   │       │   │   └── VideoSampling.php
+│   │       │       │   │       │   ├── Transcode.php
+│   │       │       │   │       │   ├── TranscodeTrait.php
+│   │       │       │   │       │   └── VideoQualifierTrait.php
+│   │       │       │   │       ├── VideoSpecificTransformationTrait.php
+│   │       │       │   │       ├── VideoTransformation.php
+│   │       │       │   │       ├── VideoTransformationInterface.php
+│   │       │       │   │       └── VideoTransformationTrait.php
+│   │       │       │   └── Utils
+│   │       │       │       ├── ArrayUtils.php
+│   │       │       │       ├── ClassUtils.php
+│   │       │       │       ├── JsonUtils.php
+│   │       │       │       ├── StringUtils.php
+│   │       │       │       └── TransformationUtils.php
+│   │       │       ├── tests
+│   │       │       │   ├── TransformationTestCase.php
+│   │       │       │   └── Unit
+│   │       │       │       ├── TestHelpers
+│   │       │       │       │   ├── TestClassA.php
+│   │       │       │       │   └── TestClassB.php
+│   │       │       │       ├── Transformation
+│   │       │       │       │   ├── Common
+│   │       │       │       │   │   ├── ActionFromQualifiersTest.php
+│   │       │       │       │   │   ├── AdjustTest.php
+│   │       │       │       │   │   ├── BackgroundTest.php
+│   │       │       │       │   │   ├── EffectTest.php
+│   │       │       │       │   │   ├── FlagTest.php
+│   │       │       │       │   │   ├── FormatTest.php
+│   │       │       │       │   │   ├── LayerTest.php
+│   │       │       │       │   │   ├── QualifiersTest.php
+│   │       │       │       │   │   ├── RotateTest.php
+│   │       │       │       │   │   ├── TransformationVariableTest.php
+│   │       │       │       │   │   └── UsageTest.php
+│   │       │       │       │   ├── Expression
+│   │       │       │       │   │   ├── ExpressionTest.php
+│   │       │       │       │   │   ├── ExpressionVariableTest.php
+│   │       │       │       │   │   └── Operator
+│   │       │       │       │   │       └── OperatorTest.php
+│   │       │       │       │   ├── Image
+│   │       │       │       │   │   ├── AnimatedEditTest.php
+│   │       │       │       │   │   ├── GenerativeEffectTest.php
+│   │       │       │       │   │   ├── ImageRoundCornersTest.php
+│   │       │       │       │   │   ├── ImageShapeTest.php
+│   │       │       │       │   │   ├── OverUnderlayTest.php
+│   │       │       │       │   │   ├── QualifierTest.php
+│   │       │       │       │   │   ├── QualityTest.php
+│   │       │       │       │   │   ├── ResizeFactoryTest.php
+│   │       │       │       │   │   ├── ResizeTest.php
+│   │       │       │       │   │   ├── TextStyleTest.php
+│   │       │       │       │   │   └── VariableTest.php
+│   │       │       │       │   ├── TransformationTest.php
+│   │       │       │       │   └── Video
+│   │       │       │       │       ├── Audio
+│   │       │       │       │       │   └── VideoAudioTest.php
+│   │       │       │       │       ├── Effect
+│   │       │       │       │       │   └── VideoEffectTest.php
+│   │       │       │       │       ├── VideoOverlayTest.php
+│   │       │       │       │       ├── VideoTranscodeTest.php
+│   │       │       │       │       └── VideoTransformationTest.php
+│   │       │       │       └── Utils
+│   │       │       │           ├── ArrayUtilsTest.php
+│   │       │       │           ├── ClassUtilsTest.php
+│   │       │       │           ├── JsonUtilsTest.php
+│   │       │       │           ├── StringUtilsTest.php
+│   │       │       │           └── UtilsTest.php
+│   │       │       └── tools
+│   │       │           ├── dev
+│   │       │           │   └── sanity
+│   │       │           │       ├── createTestFile.ts
+│   │       │           │       ├── index.ts
+│   │       │           │       ├── package.json
+│   │       │           │       ├── tsconfig.json
+│   │       │           │       └── txList
+│   │       │           └── update_version.sh
+│   │       ├── composer
+│   │       │   ├── ClassLoader.php
+│   │       │   ├── InstalledVersions.php
+│   │       │   ├── LICENSE
+│   │       │   ├── autoload_classmap.php
+│   │       │   ├── autoload_files.php
+│   │       │   ├── autoload_namespaces.php
+│   │       │   ├── autoload_psr4.php
+│   │       │   ├── autoload_real.php
+│   │       │   ├── autoload_static.php
+│   │       │   ├── installed.json
+│   │       │   ├── installed.php
+│   │       │   └── platform_check.php
+│   │       ├── guzzlehttp
+│   │       │   ├── guzzle
+│   │       │   │   ├── CHANGELOG.md
+│   │       │   │   ├── LICENSE
+│   │       │   │   ├── README.md
+│   │       │   │   ├── UPGRADING.md
+│   │       │   │   ├── composer.json
+│   │       │   │   └── src
+│   │       │   │       ├── BodySummarizer.php
+│   │       │   │       ├── BodySummarizerInterface.php
+│   │       │   │       ├── Client.php
+│   │       │   │       ├── ClientInterface.php
+│   │       │   │       ├── ClientTrait.php
+│   │       │   │       ├── Cookie
+│   │       │   │       │   ├── CookieJar.php
+│   │       │   │       │   ├── CookieJarInterface.php
+│   │       │   │       │   ├── FileCookieJar.php
+│   │       │   │       │   ├── SessionCookieJar.php
+│   │       │   │       │   └── SetCookie.php
+│   │       │   │       ├── Exception
+│   │       │   │       │   ├── BadResponseException.php
+│   │       │   │       │   ├── ClientException.php
+│   │       │   │       │   ├── ConnectException.php
+│   │       │   │       │   ├── GuzzleException.php
+│   │       │   │       │   ├── InvalidArgumentException.php
+│   │       │   │       │   ├── RequestException.php
+│   │       │   │       │   ├── ServerException.php
+│   │       │   │       │   ├── TooManyRedirectsException.php
+│   │       │   │       │   └── TransferException.php
+│   │       │   │       ├── Handler
+│   │       │   │       │   ├── CurlFactory.php
+│   │       │   │       │   ├── CurlFactoryInterface.php
+│   │       │   │       │   ├── CurlHandler.php
+│   │       │   │       │   ├── CurlMultiHandler.php
+│   │       │   │       │   ├── EasyHandle.php
+│   │       │   │       │   ├── HeaderProcessor.php
+│   │       │   │       │   ├── MockHandler.php
+│   │       │   │       │   ├── Proxy.php
+│   │       │   │       │   └── StreamHandler.php
+│   │       │   │       ├── HandlerStack.php
+│   │       │   │       ├── MessageFormatter.php
+│   │       │   │       ├── MessageFormatterInterface.php
+│   │       │   │       ├── Middleware.php
+│   │       │   │       ├── Pool.php
+│   │       │   │       ├── PrepareBodyMiddleware.php
+│   │       │   │       ├── RedirectMiddleware.php
+│   │       │   │       ├── RequestOptions.php
+│   │       │   │       ├── RetryMiddleware.php
+│   │       │   │       ├── TransferStats.php
+│   │       │   │       ├── Utils.php
+│   │       │   │       ├── functions.php
+│   │       │   │       └── functions_include.php
+│   │       │   ├── promises
+│   │       │   │   ├── CHANGELOG.md
+│   │       │   │   ├── LICENSE
+│   │       │   │   ├── README.md
+│   │       │   │   ├── composer.json
+│   │       │   │   └── src
+│   │       │   │       ├── AggregateException.php
+│   │       │   │       ├── CancellationException.php
+│   │       │   │       ├── Coroutine.php
+│   │       │   │       ├── Create.php
+│   │       │   │       ├── Each.php
+│   │       │   │       ├── EachPromise.php
+│   │       │   │       ├── FulfilledPromise.php
+│   │       │   │       ├── Is.php
+│   │       │   │       ├── Promise.php
+│   │       │   │       ├── PromiseInterface.php
+│   │       │   │       ├── PromisorInterface.php
+│   │       │   │       ├── RejectedPromise.php
+│   │       │   │       ├── RejectionException.php
+│   │       │   │       ├── TaskQueue.php
+│   │       │   │       ├── TaskQueueInterface.php
+│   │       │   │       └── Utils.php
+│   │       │   └── psr7
+│   │       │       ├── CHANGELOG.md
+│   │       │       ├── LICENSE
+│   │       │       ├── README.md
+│   │       │       ├── composer.json
+│   │       │       └── src
+│   │       │           ├── AppendStream.php
+│   │       │           ├── BufferStream.php
+│   │       │           ├── CachingStream.php
+│   │       │           ├── DroppingStream.php
+│   │       │           ├── Exception
+│   │       │           │   └── MalformedUriException.php
+│   │       │           ├── FnStream.php
+│   │       │           ├── Header.php
+│   │       │           ├── HttpFactory.php
+│   │       │           ├── InflateStream.php
+│   │       │           ├── LazyOpenStream.php
+│   │       │           ├── LimitStream.php
+│   │       │           ├── Message.php
+│   │       │           ├── MessageTrait.php
+│   │       │           ├── MimeType.php
+│   │       │           ├── MultipartStream.php
+│   │       │           ├── NoSeekStream.php
+│   │       │           ├── PumpStream.php
+│   │       │           ├── Query.php
+│   │       │           ├── Request.php
+│   │       │           ├── Response.php
+│   │       │           ├── Rfc7230.php
+│   │       │           ├── ServerRequest.php
+│   │       │           ├── Stream.php
+│   │       │           ├── StreamDecoratorTrait.php
+│   │       │           ├── StreamWrapper.php
+│   │       │           ├── UploadedFile.php
+│   │       │           ├── Uri.php
+│   │       │           ├── UriComparator.php
+│   │       │           ├── UriNormalizer.php
+│   │       │           ├── UriResolver.php
+│   │       │           └── Utils.php
+│   │       ├── monolog
+│   │       │   └── monolog
+│   │       │       ├── CHANGELOG.md
+│   │       │       ├── LICENSE
+│   │       │       ├── README.md
+│   │       │       ├── composer.json
+│   │       │       └── src
+│   │       │           └── Monolog
+│   │       │               ├── Attribute
+│   │       │               │   ├── AsMonologProcessor.php
+│   │       │               │   └── WithMonologChannel.php
+│   │       │               ├── DateTimeImmutable.php
+│   │       │               ├── ErrorHandler.php
+│   │       │               ├── Formatter
+│   │       │               │   ├── ChromePHPFormatter.php
+│   │       │               │   ├── ElasticaFormatter.php
+│   │       │               │   ├── ElasticsearchFormatter.php
+│   │       │               │   ├── FlowdockFormatter.php
+│   │       │               │   ├── FluentdFormatter.php
+│   │       │               │   ├── FormatterInterface.php
+│   │       │               │   ├── GelfMessageFormatter.php
+│   │       │               │   ├── GoogleCloudLoggingFormatter.php
+│   │       │               │   ├── HtmlFormatter.php
+│   │       │               │   ├── JsonFormatter.php
+│   │       │               │   ├── LineFormatter.php
+│   │       │               │   ├── LogglyFormatter.php
+│   │       │               │   ├── LogmaticFormatter.php
+│   │       │               │   ├── LogstashFormatter.php
+│   │       │               │   ├── MongoDBFormatter.php
+│   │       │               │   ├── NormalizerFormatter.php
+│   │       │               │   ├── ScalarFormatter.php
+│   │       │               │   ├── SyslogFormatter.php
+│   │       │               │   └── WildfireFormatter.php
+│   │       │               ├── Handler
+│   │       │               │   ├── AbstractHandler.php
+│   │       │               │   ├── AbstractProcessingHandler.php
+│   │       │               │   ├── AbstractSyslogHandler.php
+│   │       │               │   ├── AmqpHandler.php
+│   │       │               │   ├── BrowserConsoleHandler.php
+│   │       │               │   ├── BufferHandler.php
+│   │       │               │   ├── ChromePHPHandler.php
+│   │       │               │   ├── CouchDBHandler.php
+│   │       │               │   ├── CubeHandler.php
+│   │       │               │   ├── Curl
+│   │       │               │   │   └── Util.php
+│   │       │               │   ├── DeduplicationHandler.php
+│   │       │               │   ├── DoctrineCouchDBHandler.php
+│   │       │               │   ├── DynamoDbHandler.php
+│   │       │               │   ├── ElasticaHandler.php
+│   │       │               │   ├── ElasticsearchHandler.php
+│   │       │               │   ├── ErrorLogHandler.php
+│   │       │               │   ├── FallbackGroupHandler.php
+│   │       │               │   ├── FilterHandler.php
+│   │       │               │   ├── FingersCrossed
+│   │       │               │   │   ├── ActivationStrategyInterface.php
+│   │       │               │   │   ├── ChannelLevelActivationStrategy.php
+│   │       │               │   │   └── ErrorLevelActivationStrategy.php
+│   │       │               │   ├── FingersCrossedHandler.php
+│   │       │               │   ├── FirePHPHandler.php
+│   │       │               │   ├── FleepHookHandler.php
+│   │       │               │   ├── FlowdockHandler.php
+│   │       │               │   ├── FormattableHandlerInterface.php
+│   │       │               │   ├── FormattableHandlerTrait.php
+│   │       │               │   ├── GelfHandler.php
+│   │       │               │   ├── GroupHandler.php
+│   │       │               │   ├── Handler.php
+│   │       │               │   ├── HandlerInterface.php
+│   │       │               │   ├── HandlerWrapper.php
+│   │       │               │   ├── IFTTTHandler.php
+│   │       │               │   ├── InsightOpsHandler.php
+│   │       │               │   ├── LogEntriesHandler.php
+│   │       │               │   ├── LogglyHandler.php
+│   │       │               │   ├── LogmaticHandler.php
+│   │       │               │   ├── MailHandler.php
+│   │       │               │   ├── MandrillHandler.php
+│   │       │               │   ├── MissingExtensionException.php
+│   │       │               │   ├── MongoDBHandler.php
+│   │       │               │   ├── NativeMailerHandler.php
+│   │       │               │   ├── NewRelicHandler.php
+│   │       │               │   ├── NoopHandler.php
+│   │       │               │   ├── NullHandler.php
+│   │       │               │   ├── OverflowHandler.php
+│   │       │               │   ├── PHPConsoleHandler.php
+│   │       │               │   ├── ProcessHandler.php
+│   │       │               │   ├── ProcessableHandlerInterface.php
+│   │       │               │   ├── ProcessableHandlerTrait.php
+│   │       │               │   ├── PsrHandler.php
+│   │       │               │   ├── PushoverHandler.php
+│   │       │               │   ├── RedisHandler.php
+│   │       │               │   ├── RedisPubSubHandler.php
+│   │       │               │   ├── RollbarHandler.php
+│   │       │               │   ├── RotatingFileHandler.php
+│   │       │               │   ├── SamplingHandler.php
+│   │       │               │   ├── SendGridHandler.php
+│   │       │               │   ├── Slack
+│   │       │               │   │   └── SlackRecord.php
+│   │       │               │   ├── SlackHandler.php
+│   │       │               │   ├── SlackWebhookHandler.php
+│   │       │               │   ├── SocketHandler.php
+│   │       │               │   ├── SqsHandler.php
+│   │       │               │   ├── StreamHandler.php
+│   │       │               │   ├── SymfonyMailerHandler.php
+│   │       │               │   ├── SyslogHandler.php
+│   │       │               │   ├── SyslogUdp
+│   │       │               │   │   └── UdpSocket.php
+│   │       │               │   ├── SyslogUdpHandler.php
+│   │       │               │   ├── TelegramBotHandler.php
+│   │       │               │   ├── TestHandler.php
+│   │       │               │   ├── WebRequestRecognizerTrait.php
+│   │       │               │   ├── WhatFailureGroupHandler.php
+│   │       │               │   └── ZendMonitorHandler.php
+│   │       │               ├── Level.php
+│   │       │               ├── LogRecord.php
+│   │       │               ├── Logger.php
+│   │       │               ├── Processor
+│   │       │               │   ├── ClosureContextProcessor.php
+│   │       │               │   ├── GitProcessor.php
+│   │       │               │   ├── HostnameProcessor.php
+│   │       │               │   ├── IntrospectionProcessor.php
+│   │       │               │   ├── LoadAverageProcessor.php
+│   │       │               │   ├── MemoryPeakUsageProcessor.php
+│   │       │               │   ├── MemoryProcessor.php
+│   │       │               │   ├── MemoryUsageProcessor.php
+│   │       │               │   ├── MercurialProcessor.php
+│   │       │               │   ├── ProcessIdProcessor.php
+│   │       │               │   ├── ProcessorInterface.php
+│   │       │               │   ├── PsrLogMessageProcessor.php
+│   │       │               │   ├── TagProcessor.php
+│   │       │               │   ├── UidProcessor.php
+│   │       │               │   └── WebProcessor.php
+│   │       │               ├── Registry.php
+│   │       │               ├── ResettableInterface.php
+│   │       │               ├── SignalHandler.php
+│   │       │               ├── Test
+│   │       │               │   └── TestCase.php
+│   │       │               └── Utils.php
+│   │       ├── psr
+│   │       │   ├── http-client
+│   │       │   │   ├── CHANGELOG.md
+│   │       │   │   ├── LICENSE
+│   │       │   │   ├── README.md
+│   │       │   │   ├── composer.json
+│   │       │   │   └── src
+│   │       │   │       ├── ClientExceptionInterface.php
+│   │       │   │       ├── ClientInterface.php
+│   │       │   │       ├── NetworkExceptionInterface.php
+│   │       │   │       └── RequestExceptionInterface.php
+│   │       │   ├── http-factory
+│   │       │   │   ├── LICENSE
+│   │       │   │   ├── README.md
+│   │       │   │   ├── composer.json
+│   │       │   │   └── src
+│   │       │   │       ├── RequestFactoryInterface.php
+│   │       │   │       ├── ResponseFactoryInterface.php
+│   │       │   │       ├── ServerRequestFactoryInterface.php
+│   │       │   │       ├── StreamFactoryInterface.php
+│   │       │   │       ├── UploadedFileFactoryInterface.php
+│   │       │   │       └── UriFactoryInterface.php
+│   │       │   ├── http-message
+│   │       │   │   ├── CHANGELOG.md
+│   │       │   │   ├── LICENSE
+│   │       │   │   ├── README.md
+│   │       │   │   ├── composer.json
+│   │       │   │   ├── docs
+│   │       │   │   │   ├── PSR7-Interfaces.md
+│   │       │   │   │   └── PSR7-Usage.md
+│   │       │   │   └── src
+│   │       │   │       ├── MessageInterface.php
+│   │       │   │       ├── RequestInterface.php
+│   │       │   │       ├── ResponseInterface.php
+│   │       │   │       ├── ServerRequestInterface.php
+│   │       │   │       ├── StreamInterface.php
+│   │       │   │       ├── UploadedFileInterface.php
+│   │       │   │       └── UriInterface.php
+│   │       │   └── log
+│   │       │       ├── LICENSE
+│   │       │       ├── README.md
+│   │       │       ├── composer.json
+│   │       │       └── src
+│   │       │           ├── AbstractLogger.php
+│   │       │           ├── InvalidArgumentException.php
+│   │       │           ├── LogLevel.php
+│   │       │           ├── LoggerAwareInterface.php
+│   │       │           ├── LoggerAwareTrait.php
+│   │       │           ├── LoggerInterface.php
+│   │       │           ├── LoggerTrait.php
+│   │       │           └── NullLogger.php
+│   │       ├── ralouphie
+│   │       │   └── getallheaders
+│   │       │       ├── LICENSE
+│   │       │       ├── README.md
+│   │       │       ├── composer.json
+│   │       │       └── src
+│   │       │           └── getallheaders.php
+│   │       └── symfony
+│   │           └── deprecation-contracts
+│   │               ├── CHANGELOG.md
+│   │               ├── LICENSE
+│   │               ├── README.md
+│   │               ├── composer.json
+│   │               └── function.php
+│   ├── notesUploads
+│   │   ├── A12345678901718611087.png
+│   │   └── A12345678901718734245.png
+│   ├── noticeUploads
+│   │   ├── A98765432101729104600.jpg
+│   │   └── A98765432101729290185.jfif
+│   ├── owner_panel
+│   │   ├── change-password.php
+│   │   ├── config.php
+│   │   ├── css
+│   │   │   ├── bootstrap-grid.css
+│   │   │   ├── bootstrap-grid.css.map
+│   │   │   ├── bootstrap-grid.min.css
+│   │   │   ├── bootstrap-grid.min.css.map
+│   │   │   ├── bootstrap-grid.rtl.css
+│   │   │   ├── bootstrap-grid.rtl.css.map
+│   │   │   ├── bootstrap-grid.rtl.min.css
+│   │   │   ├── bootstrap-grid.rtl.min.css.map
+│   │   │   ├── bootstrap-reboot.css
+│   │   │   ├── bootstrap-reboot.css.map
+│   │   │   ├── bootstrap-reboot.min.css
+│   │   │   ├── bootstrap-reboot.min.css.map
+│   │   │   ├── bootstrap-reboot.rtl.css
+│   │   │   ├── bootstrap-reboot.rtl.css.map
+│   │   │   ├── bootstrap-reboot.rtl.min.css
+│   │   │   ├── bootstrap-reboot.rtl.min.css.map
+│   │   │   ├── bootstrap-utilities.css
+│   │   │   ├── bootstrap-utilities.css.map
+│   │   │   ├── bootstrap-utilities.min.css
+│   │   │   ├── bootstrap-utilities.min.css.map
+│   │   │   ├── bootstrap-utilities.rtl.css
+│   │   │   ├── bootstrap-utilities.rtl.css.map
+│   │   │   ├── bootstrap-utilities.rtl.min.css
+│   │   │   ├── bootstrap-utilities.rtl.min.css.map
+│   │   │   ├── bootstrap.css
+│   │   │   ├── bootstrap.css.map
+│   │   │   ├── bootstrap.min.css
+│   │   │   ├── bootstrap.min.css.map
+│   │   │   ├── bootstrap.rtl.css
+│   │   │   ├── bootstrap.rtl.css.map
+│   │   │   ├── bootstrap.rtl.min.css
+│   │   │   └── bootstrap.rtl.min.css.map
+│   │   ├── event
+│   │   │   ├── connect.php
+│   │   │   ├── delete_event.php
+│   │   │   ├── event.php
+│   │   │   ├── fetch_event.php
+│   │   │   ├── from.php
+│   │   │   ├── single.php
+│   │   │   └── uploads
+│   │   │       ├── AI.jfif
+│   │   │       └── WhatsApp Image 2024-10-21 at 21.21.33 (2).jpeg
+│   │   ├── fetch-data
+│   │   │   ├── config.php
+│   │   │   ├── fetch-attendence.php
+│   │   │   ├── fetch-student.php
+│   │   │   ├── fetch-teachers.php
+│   │   │   ├── logout.php
+│   │   │   ├── notice-delete.php
+│   │   │   ├── search-student.php
+│   │   │   ├── search-teacher.php
+│   │   │   ├── select-students.php
+│   │   │   ├── send-notice.php
+│   │   │   └── verfyRoleRedirect.php
+│   │   ├── img
+│   │   │   ├── arzoo.jpg
+│   │   │   ├── background.jpg
+│   │   │   ├── qr2.jpg
+│   │   │   ├── send.svg
+│   │   │   ├── student.png
+│   │   │   ├── teac.gif
+│   │   │   ├── teacher.png
+│   │   │   ├── thumb.gif
+│   │   │   └── trash.svg
+│   │   ├── index.php
+│   │   ├── logout.php
+│   │   ├── make-payment.php
+│   │   ├── modal-student.php
+│   │   ├── modal-teacher.php
+│   │   ├── notices.php
+│   │   ├── qr.php
+│   │   ├── see-payment.php
+│   │   ├── student-attendence.php
+│   │   ├── student-list.php
+│   │   ├── style.css
+│   │   └── teacher-list.php
+│   ├── phpmailer
+│   │   ├── COMMITMENT
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── SECURITY.md
+│   │   ├── VERSION
+│   │   ├── composer.json
+│   │   ├── get_oauth_token.php
+│   │   ├── language
+│   │   │   ├── phpmailer.lang-af.php
+│   │   │   ├── phpmailer.lang-ar.php
+│   │   │   ├── phpmailer.lang-as.php
+│   │   │   ├── phpmailer.lang-az.php
+│   │   │   ├── phpmailer.lang-ba.php
+│   │   │   ├── phpmailer.lang-be.php
+│   │   │   ├── phpmailer.lang-bg.php
+│   │   │   ├── phpmailer.lang-bn.php
+│   │   │   ├── phpmailer.lang-ca.php
+│   │   │   ├── phpmailer.lang-cs.php
+│   │   │   ├── phpmailer.lang-da.php
+│   │   │   ├── phpmailer.lang-de.php
+│   │   │   ├── phpmailer.lang-el.php
+│   │   │   ├── phpmailer.lang-eo.php
+│   │   │   ├── phpmailer.lang-es.php
+│   │   │   ├── phpmailer.lang-et.php
+│   │   │   ├── phpmailer.lang-fa.php
+│   │   │   ├── phpmailer.lang-fi.php
+│   │   │   ├── phpmailer.lang-fo.php
+│   │   │   ├── phpmailer.lang-fr.php
+│   │   │   ├── phpmailer.lang-gl.php
+│   │   │   ├── phpmailer.lang-he.php
+│   │   │   ├── phpmailer.lang-hi.php
+│   │   │   ├── phpmailer.lang-hr.php
+│   │   │   ├── phpmailer.lang-hu.php
+│   │   │   ├── phpmailer.lang-hy.php
+│   │   │   ├── phpmailer.lang-id.php
+│   │   │   ├── phpmailer.lang-it.php
+│   │   │   ├── phpmailer.lang-ja.php
+│   │   │   ├── phpmailer.lang-ka.php
+│   │   │   ├── phpmailer.lang-ko.php
+│   │   │   ├── phpmailer.lang-lt.php
+│   │   │   ├── phpmailer.lang-lv.php
+│   │   │   ├── phpmailer.lang-mg.php
+│   │   │   ├── phpmailer.lang-mn.php
+│   │   │   ├── phpmailer.lang-ms.php
+│   │   │   ├── phpmailer.lang-nb.php
+│   │   │   ├── phpmailer.lang-nl.php
+│   │   │   ├── phpmailer.lang-pl.php
+│   │   │   ├── phpmailer.lang-pt.php
+│   │   │   ├── phpmailer.lang-pt_br.php
+│   │   │   ├── phpmailer.lang-ro.php
+│   │   │   ├── phpmailer.lang-ru.php
+│   │   │   ├── phpmailer.lang-si.php
+│   │   │   ├── phpmailer.lang-sk.php
+│   │   │   ├── phpmailer.lang-sl.php
+│   │   │   ├── phpmailer.lang-sr.php
+│   │   │   ├── phpmailer.lang-sr_latn.php
+│   │   │   ├── phpmailer.lang-sv.php
+│   │   │   ├── phpmailer.lang-tl.php
+│   │   │   ├── phpmailer.lang-tr.php
+│   │   │   ├── phpmailer.lang-uk.php
+│   │   │   ├── phpmailer.lang-vi.php
+│   │   │   ├── phpmailer.lang-zh.php
+│   │   │   └── phpmailer.lang-zh_cn.php
+│   │   └── src
+│   │       ├── DSNConfigurator.php
+│   │       ├── Exception.php
+│   │       ├── OAuth.php
+│   │       ├── OAuthTokenProvider.php
+│   │       ├── PHPMailer.php
+│   │       ├── POP3.php
+│   │       └── SMTP.php
+│   ├── screenshots
+│   │   ├── 1.png
+│   │   ├── 10.png
+│   │   ├── 11.png
+│   │   ├── 12.png
+│   │   ├── 13.png
+│   │   ├── 14.png
+│   │   ├── 15.png
+│   │   ├── 16.png
+│   │   ├── 17.png
+│   │   ├── 18.png
+│   │   ├── 19.png
+│   │   ├── 2.png
+│   │   ├── 20.png
+│   │   ├── 3.png
+│   │   ├── 4.png
+│   │   ├── 5.png
+│   │   ├── 6.png
+│   │   ├── 7.png
+│   │   ├── 8.png
+│   │   └── 9.png
+│   ├── shared
+│   │   ├── _footer.php
+│   │   ├── _header.php
+│   │   ├── _navbar.php
+│   │   ├── app.js
+│   │   ├── capp.png
+│   │   ├── club.jpg
+│   │   ├── feature-cards.php
+│   │   ├── style.css
+│   │   └── this.jpg
+│   ├── studentUploads
+│   │   ├── S17187912921718791292.png
+│   │   └── S17240358011724035801.png
+│   ├── student_panel
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── app.js
+│   │   ├── buslocation.php
+│   │   ├── buspanel.php
+│   │   ├── check-fee-recipt.php
+│   │   ├── connect.php
+│   │   ├── database.php
+│   │   ├── event
+│   │   │   ├── connect.php
+│   │   │   ├── delete_event.php
+│   │   │   ├── event.php
+│   │   │   ├── fetch_event.php
+│   │   │   ├── from.php
+│   │   │   ├── single.php
+│   │   │   └── uploads
+│   │   │       ├── AI.jfif
+│   │   │       └── WhatsApp Image 2024-10-21 at 21.21.33 (2).jpeg
+│   │   ├── exam.php
+│   │   ├── fee-payment.php
+│   │   ├── fetch-data
+│   │   │   ├── progress-data.php
+│   │   │   └── send-request.php
+│   │   ├── fetchAttendence.php
+│   │   ├── fetchAttendencePercentage.php
+│   │   ├── fetchTimetable.php
+│   │   ├── file.svg
+│   │   ├── images
+│   │   │   ├── bus-icon.png
+│   │   │   ├── bus.png
+│   │   │   ├── logo.png
+│   │   │   ├── pending.gif
+│   │   │   ├── photo.png
+│   │   │   ├── profile-1.png
+│   │   │   ├── profile-2.png
+│   │   │   └── qr.jpg
+│   │   ├── index.js
+│   │   ├── index.php
+│   │   ├── logout.php
+│   │   ├── password.php
+│   │   ├── progress.php
+│   │   ├── search.svg
+│   │   ├── style.css
+│   │   ├── styles.css
+│   │   ├── timeTable.js
+│   │   ├── timetable.php
+│   │   ├── verifyRoleRedirect.php
+│   │   └── workspace.php
+│   ├── syllabusUploads
+│   │   ├── A98765432101729009254.pdf
+│   │   ├── A98765432101729023043.pdf
+│   │   ├── HTML.pdf
+│   │   ├── S2-Chap2-TW..pdf
+│   │   ├── T17187911911718792285.png
+│   │   └── T17187911911718807206.jpeg
+│   ├── teacherUploads
+│   │   ├── T17128944781718771158.png
+│   │   ├── T17128965361718731026.png
+│   │   └── T17187911911729294911.jpg
+│   └── teacher_panel
+│       ├── attendence.php
+│       ├── css
+│       │   ├── bootstrap-grid.css
+│       │   ├── bootstrap-grid.css.map
+│       │   ├── bootstrap-grid.min.css
+│       │   ├── bootstrap-grid.min.css.map
+│       │   ├── bootstrap-grid.rtl.css
+│       │   ├── bootstrap-grid.rtl.css.map
+│       │   ├── bootstrap-grid.rtl.min.css
+│       │   ├── bootstrap-grid.rtl.min.css.map
+│       │   ├── bootstrap-reboot.css
+│       │   ├── bootstrap-reboot.css.map
+│       │   ├── bootstrap-reboot.min.css
+│       │   ├── bootstrap-reboot.min.css.map
+│       │   ├── bootstrap-reboot.rtl.css
+│       │   ├── bootstrap-reboot.rtl.css.map
+│       │   ├── bootstrap-reboot.rtl.min.css
+│       │   ├── bootstrap-reboot.rtl.min.css.map
+│       │   ├── bootstrap-utilities.css
+│       │   ├── bootstrap-utilities.css.map
+│       │   ├── bootstrap-utilities.min.css
+│       │   ├── bootstrap-utilities.min.css.map
+│       │   ├── bootstrap-utilities.rtl.css
+│       │   ├── bootstrap-utilities.rtl.css.map
+│       │   ├── bootstrap-utilities.rtl.min.css
+│       │   ├── bootstrap-utilities.rtl.min.css.map
+│       │   ├── bootstrap.css
+│       │   ├── bootstrap.css.map
+│       │   ├── bootstrap.min.css
+│       │   ├── bootstrap.min.css.map
+│       │   ├── bootstrap.rtl.css
+│       │   ├── bootstrap.rtl.css.map
+│       │   ├── bootstrap.rtl.min.css
+│       │   └── bootstrap.rtl.min.css.map
+│       ├── dashboard.php
+│       ├── download.php
+│       ├── event
+│       │   ├── connect.php
+│       │   ├── delete_event.php
+│       │   ├── event.php
+│       │   ├── fetch_event.php
+│       │   ├── from.php
+│       │   ├── single.php
+│       │   └── uploads
+│       │       ├── AI.jfif
+│       │       └── WhatsApp Image 2024-10-21 at 21.21.33 (2).jpeg
+│       ├── js
+│       │   ├── bootstrap.bundle.js
+│       │   ├── bootstrap.bundle.js.map
+│       │   ├── bootstrap.bundle.min.js
+│       │   ├── bootstrap.bundle.min.js.map
+│       │   ├── bootstrap.esm.js
+│       │   ├── bootstrap.esm.js.map
+│       │   ├── bootstrap.esm.min.js
+│       │   ├── bootstrap.esm.min.js.map
+│       │   ├── bootstrap.js
+│       │   ├── bootstrap.js.map
+│       │   ├── bootstrap.min.js
+│       │   └── bootstrap.min.js.map
+│       ├── leaves.php
+│       ├── marks.php
+│       ├── notes.php
+│       ├── noticeboard.php
+│       ├── partials
+│       │   ├── _footer.php
+│       │   ├── _header.php
+│       │   ├── _navbar.php
+│       │   ├── _sidebar.php
+│       │   ├── config.php
+│       │   ├── select_classes.php
+│       │   ├── selelct_section.php
+│       │   └── student-shared
+│       │       └── feedback-tab.php
+│       ├── script.js
+│       ├── searchFunction.php
+│       ├── settings-style.css
+│       ├── settings.php
+│       ├── student.php
+│       ├── style.css
+│       ├── subjects.php
+│       ├── syllabus.php
+│       ├── timetable.php
+│       ├── upload.php
+│       ├── upload_process.php
+│       └── verifyRoleRedirect.php
+├── output.txt
+├── preview.jpg
+├── scss
+│   ├── bootstrap
+│   │   └── scss
+│   │       ├── _accordion.scss
+│   │       ├── _alert.scss
+│   │       ├── _badge.scss
+│   │       ├── _breadcrumb.scss
+│   │       ├── _button-group.scss
+│   │       ├── _buttons.scss
+│   │       ├── _card.scss
+│   │       ├── _carousel.scss
+│   │       ├── _close.scss
+│   │       ├── _containers.scss
+│   │       ├── _dropdown.scss
+│   │       ├── _forms.scss
+│   │       ├── _functions.scss
+│   │       ├── _grid.scss
+│   │       ├── _helpers.scss
+│   │       ├── _images.scss
+│   │       ├── _list-group.scss
+│   │       ├── _mixins.scss
+│   │       ├── _modal.scss
+│   │       ├── _nav.scss
+│   │       ├── _navbar.scss
+│   │       ├── _offcanvas.scss
+│   │       ├── _pagination.scss
+│   │       ├── _popover.scss
+│   │       ├── _progress.scss
+│   │       ├── _reboot.scss
+│   │       ├── _root.scss
+│   │       ├── _spinners.scss
+│   │       ├── _tables.scss
+│   │       ├── _toasts.scss
+│   │       ├── _tooltip.scss
+│   │       ├── _transitions.scss
+│   │       ├── _type.scss
+│   │       ├── _utilities.scss
+│   │       ├── _variables.scss
+│   │       ├── bootstrap-grid.scss
+│   │       ├── bootstrap-reboot.scss
+│   │       ├── bootstrap-utilities.scss
+│   │       ├── bootstrap.scss
+│   │       ├── forms
+│   │       │   ├── _floating-labels.scss
+│   │       │   ├── _form-check.scss
+│   │       │   ├── _form-control.scss
+│   │       │   ├── _form-range.scss
+│   │       │   ├── _form-select.scss
+│   │       │   ├── _form-text.scss
+│   │       │   ├── _input-group.scss
+│   │       │   ├── _labels.scss
+│   │       │   └── _validation.scss
+│   │       ├── helpers
+│   │       │   ├── _clearfix.scss
+│   │       │   ├── _colored-links.scss
+│   │       │   ├── _position.scss
+│   │       │   ├── _ratio.scss
+│   │       │   ├── _stretched-link.scss
+│   │       │   ├── _text-truncation.scss
+│   │       │   └── _visually-hidden.scss
+│   │       ├── mixins
+│   │       │   ├── _alert.scss
+│   │       │   ├── _border-radius.scss
+│   │       │   ├── _box-shadow.scss
+│   │       │   ├── _breakpoints.scss
+│   │       │   ├── _buttons.scss
+│   │       │   ├── _caret.scss
+│   │       │   ├── _clearfix.scss
+│   │       │   ├── _color-scheme.scss
+│   │       │   ├── _container.scss
+│   │       │   ├── _deprecate.scss
+│   │       │   ├── _forms.scss
+│   │       │   ├── _gradients.scss
+│   │       │   ├── _grid.scss
+│   │       │   ├── _image.scss
+│   │       │   ├── _list-group.scss
+│   │       │   ├── _lists.scss
+│   │       │   ├── _pagination.scss
+│   │       │   ├── _reset-text.scss
+│   │       │   ├── _resize.scss
+│   │       │   ├── _table-variants.scss
+│   │       │   ├── _text-truncate.scss
+│   │       │   ├── _transition.scss
+│   │       │   ├── _utilities.scss
+│   │       │   └── _visually-hidden.scss
+│   │       ├── utilities
+│   │       │   └── _api.scss
+│   │       └── vendor
+│   │           └── _rfs.scss
+│   └── bootstrap.scss
+├── signup.php
+├── src
+├── subscribe.php
+├── team.php
+└── upload
+    ├── AIDEV.pdf
+    ├── design.PNG
+    ├── event.png
+    ├── event2.png
+    ├── form.php
+    ├── pro.jpg
+    ├── resp.PNG
+    ├── resp2.PNG
+    ├── resp3.PNG
+    ├── resp4.PNG
+    ├── sec.PNG
+    ├── tr.PNG
+    ├── upload.php
+    └── vice.PNG
+
+287 directories, 2067 files

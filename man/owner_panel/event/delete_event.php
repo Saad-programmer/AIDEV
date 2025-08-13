@@ -16,6 +16,6 @@ if (isset($_GET['id'])) {
 }
 
 // Redirect back to events page
-header("Location: events.php");
+header("Location: event.php");
 exit();
 ?>

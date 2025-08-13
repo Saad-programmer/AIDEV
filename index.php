@@ -49,13 +49,15 @@ $result = $conn->query($sql);
 
     <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="/PLAT/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
+    <link href="css/style2.css" rel="stylesheet">
+
    
 </head>
 
@@ -83,24 +85,20 @@ $result = $conn->query($sql);
             <div class="navbar-nav ms-auto p-4 p-lg-0">
                 <a href="index.php" class="nav-item nav-link active">Home</a>
                 <a href="about.php" class="nav-item nav-link">About</a>
-                <a href="/PLAT/man/admin_panel/event/event1.php" class="nav-item nav-link">Events</a>
-                <a href="courses.php" class="nav-item nav-link">Courses</a>
+                <a href="event1.php" class="nav-item nav-link">Events</a>
+                <a href="courses.php" class="nav-item nav-link ">Courses</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                     <div class="dropdown-menu fade-down m-0">
                         <a href="team.php" class="dropdown-item">Our Team</a>
-                        <a href="testimonial.php" class="dropdown-item">Testimonial</a>
+                        <a href="projects.php" class="dropdown-item">Projects</a>
 
                     </div>
                 </div>
                 <a href="contact.php" class="nav-item nav-link">Contact</a>
                 <a href="man/login.php" class="nav-item nav-link"><i class="fa fa-user"></i></a>
                 <a href="#" class="nav-item nav-link">
-
-                <div id="google_translate_element">
-                </div>
-
-
+                    <div id="google_translate_element"></div>
                 </a>
             </div>
         </div>
@@ -110,7 +108,7 @@ $result = $conn->query($sql);
 
     <!-- Carousel Start -->
     <div class="container-fluid p-0 mb-4">
-    <div class="owl-carousel header-carousel position-relative">
+        <div class="owl-carousel header-carousel position-relative">
             <div class="owl-carousel-item position-relative">
                 <img class="img-fluid" src="img/carousel-1.jpg" alt="">
                 <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
@@ -126,7 +124,7 @@ $result = $conn->query($sql);
                                     your expertise in technology, business, arts, and more. Start learning today!</p>
                                 <a href="about.php"
                                     class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft" color="blue">Read More</a>
-                                <a href="./man/login.php" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
+                                <a href="man/login.php" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
                                     Now</a>
                             </div>
                         </div>
@@ -148,7 +146,7 @@ $result = $conn->query($sql);
                                     projects. Experience hands-on learning that keeps you motivated and inspired.</p>
                                 <a href="about.php"
                                     class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">Read More</a>
-                                <a href="./man/login.php" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
+                                <a href="man/login.php" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
                                     Now</a>
                             </div>
                         </div>
@@ -172,8 +170,8 @@ $result = $conn->query($sql);
                                         <?php echo date('F j, Y', strtotime($row['event_date'])); ?> at <?php echo date('H:i', strtotime($row['event_time'])); ?>
                                     </h1>
                                     <p class="text-white mb-4 pb-2">Join us for an unforgettable event experience!</p>
-                                    <a href="/PLAT/man/admin_panel/event/event1.php" class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">Read More</a>
-                                    <a href="/PLAT/man/admin_panel/event/event1.php" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join Now</a>
+                                    <a href="event1.php" class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">Read More</a>
+                                    <a href="cll/login.php" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join Now</a>
                                 </div>
                             </div>
                         </div>
@@ -186,10 +184,7 @@ $result = $conn->query($sql);
     </div>
 </div>
 
-<?php
-// Close the database connection
-$conn->close();
-?>
+
     <!-- Carousel End -->
 
 

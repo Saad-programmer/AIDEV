@@ -1,5 +1,5 @@
 <?php
-$dbc = mysqli_connect("localhost", "root", "vijai@123", "enigma")
+$dbc = mysqli_connect("localhost", "root", "", "enigma")
     or die("Unable to select database");
 
 session_start();
